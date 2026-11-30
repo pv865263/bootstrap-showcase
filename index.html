@@ -7,6 +7,11 @@
     <title>Bootstrap Showcase</title>
     <link id="css-default" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
     <link id="css-custom" href="theme/bootstrap.min.css" rel="stylesheet" disabled>
+    <link rel="stylesheet" href="css/examples/heroes.css">
+    <link rel="stylesheet" href="css/examples/features.css">
+    <link rel="stylesheet" href="css/examples/jumbotrons.css">
+    <link rel="stylesheet" href="css/examples/features-inline.css">
+    <link rel="stylesheet" href="css/examples/jumbotrons-inline.css">
   </head>
   <body>
     <div id="slot-top"></div>
@@ -14,6 +19,1074 @@
     <main class="container py-5">
       <h1>Bootstrap Showcase</h1>
       <p class="lead">Uma biblioteca pessoal de blocos Bootstrap 5.3.8, copiados de fontes oficiais e catalogados para reuso.</p>
+      <nav aria-label="Block index">
+        <ul class="list-unstyled">
+          <li><a href="#home-00">HOME-00 — Page index</a></li>
+          <li><a href="#home-01">HOME-01 — Centered hero</a></li>
+          <li><a href="#home-02">HOME-02 — Centered screenshot hero</a></li>
+          <li><a href="#home-03">HOME-03 — Left-aligned hero with image</a></li>
+          <li><a href="#home-04">HOME-04 — Sign-up form hero</a></li>
+          <li><a href="#home-05">HOME-05 — Border hero with cropped image</a></li>
+          <li><a href="#home-06">HOME-06 — Dark color hero</a></li>
+          <li><a href="#home-07">HOME-07 — Columns with icons</a></li>
+          <li><a href="#home-08">HOME-08 — Hanging icons</a></li>
+          <li><a href="#home-09">HOME-09 — Custom cards</a></li>
+          <li><a href="#home-10">HOME-10 — Icon grid</a></li>
+          <li><a href="#home-11">HOME-11 — Features with title</a></li>
+          <li><a href="#home-12">HOME-12 — Jumbotron with icon</a></li>
+          <li><a href="#home-13">HOME-13 — Placeholder jumbotron</a></li>
+          <li><a href="#home-14">HOME-14 — Full-width jumbotron</a></li>
+          <li><a href="#home-15">HOME-15 — Basic jumbotron</a></li>
+        </ul>
+      </nav>
+    <svg xmlns="http://www.w3.org/2000/svg" class="d-none">
+      <symbol id="bootstrap" viewBox="0 0 118 94">
+        <title>Bootstrap</title>
+        <path
+          fill-rule="evenodd"
+          clip-rule="evenodd"
+          d="M24.509 0c-6.733 0-11.715 5.893-11.492 12.284.214 6.14-.064 14.092-2.066 20.577C8.943 39.365 5.547 43.485 0 44.014v5.972c5.547.529 8.943 4.649 10.951 11.153 2.002 6.485 2.28 14.437 2.066 20.577C12.794 88.106 17.776 94 24.51 94H93.5c6.733 0 11.714-5.893 11.491-12.284-.214-6.14.064-14.092 2.066-20.577 2.009-6.504 5.396-10.624 10.943-11.153v-5.972c-5.547-.529-8.934-4.649-10.943-11.153-2.002-6.484-2.28-14.437-2.066-20.577C105.214 5.894 100.233 0 93.5 0H24.508zM80 57.863C80 66.663 73.436 72 62.543 72H44a2 2 0 01-2-2V24a2 2 0 012-2h18.437c9.083 0 15.044 4.92 15.044 12.474 0 5.302-4.01 10.049-9.119 10.88v.277C75.317 46.394 80 51.21 80 57.863zM60.521 28.34H49.948v14.934h8.905c6.884 0 10.68-2.772 10.68-7.727 0-4.643-3.264-7.207-9.012-7.207zM49.948 49.2v16.458H60.91c7.167 0 10.964-2.876 10.964-8.281 0-5.406-3.903-8.178-11.425-8.178H49.948z"
+        ></path>
+      </symbol>
+      <symbol id="home" viewBox="0 0 16 16">
+        <path
+          d="M8.354 1.146a.5.5 0 0 0-.708 0l-6 6A.5.5 0 0 0 1.5 7.5v7a.5.5 0 0 0 .5.5h4.5a.5.5 0 0 0 .5-.5v-4h2v4a.5.5 0 0 0 .5.5H14a.5.5 0 0 0 .5-.5v-7a.5.5 0 0 0-.146-.354L13 5.793V2.5a.5.5 0 0 0-.5-.5h-1a.5.5 0 0 0-.5.5v1.293L8.354 1.146zM2.5 14V7.707l5.5-5.5 5.5 5.5V14H10v-4a.5.5 0 0 0-.5-.5h-3a.5.5 0 0 0-.5.5v4H2.5z"
+        ></path>
+      </symbol>
+      <symbol id="speedometer2" viewBox="0 0 16 16">
+        <path
+          d="M8 4a.5.5 0 0 1 .5.5V6a.5.5 0 0 1-1 0V4.5A.5.5 0 0 1 8 4zM3.732 5.732a.5.5 0 0 1 .707 0l.915.914a.5.5 0 1 1-.708.708l-.914-.915a.5.5 0 0 1 0-.707zM2 10a.5.5 0 0 1 .5-.5h1.586a.5.5 0 0 1 0 1H2.5A.5.5 0 0 1 2 10zm9.5 0a.5.5 0 0 1 .5-.5h1.5a.5.5 0 0 1 0 1H12a.5.5 0 0 1-.5-.5zm.754-4.246a.389.389 0 0 0-.527-.02L7.547 9.31a.91.91 0 1 0 1.302 1.258l3.434-4.297a.389.389 0 0 0-.029-.518z"
+        ></path>
+        <path
+          fill-rule="evenodd"
+          d="M0 10a8 8 0 1 1 15.547 2.661c-.442 1.253-1.845 1.602-2.932 1.25C11.309 13.488 9.475 13 8 13c-1.474 0-3.31.488-4.615.911-1.087.352-2.49.003-2.932-1.25A7.988 7.988 0 0 1 0 10zm8-7a7 7 0 0 0-6.603 9.329c.203.575.923.876 1.68.63C4.397 12.533 6.358 12 8 12s3.604.532 4.923.96c.757.245 1.477-.056 1.68-.631A7 7 0 0 0 8 3z"
+        ></path>
+      </symbol>
+      <symbol id="table" viewBox="0 0 16 16">
+        <path
+          d="M0 2a2 2 0 0 1 2-2h12a2 2 0 0 1 2 2v12a2 2 0 0 1-2 2H2a2 2 0 0 1-2-2V2zm15 2h-4v3h4V4zm0 4h-4v3h4V8zm0 4h-4v3h3a1 1 0 0 0 1-1v-2zm-5 3v-3H6v3h4zm-5 0v-3H1v2a1 1 0 0 0 1 1h3zm-4-4h4V8H1v3zm0-4h4V4H1v3zm5-3v3h4V4H6zm4 4H6v3h4V8z"
+        ></path>
+      </symbol>
+      <symbol id="people-circle" viewBox="0 0 16 16">
+        <path d="M11 6a3 3 0 1 1-6 0 3 3 0 0 1 6 0z"></path>
+        <path
+          fill-rule="evenodd"
+          d="M0 8a8 8 0 1 1 16 0A8 8 0 0 1 0 8zm8-7a7 7 0 0 0-5.468 11.37C3.242 11.226 4.805 10 8 10s4.757 1.225 5.468 2.37A7 7 0 0 0 8 1z"
+        ></path>
+      </symbol>
+      <symbol id="collection" viewBox="0 0 16 16">
+        <path
+          d="M2.5 3.5a.5.5 0 0 1 0-1h11a.5.5 0 0 1 0 1h-11zm2-2a.5.5 0 0 1 0-1h7a.5.5 0 0 1 0 1h-7zM0 13a1.5 1.5 0 0 0 1.5 1.5h13A1.5 1.5 0 0 0 16 13V6a1.5 1.5 0 0 0-1.5-1.5h-13A1.5 1.5 0 0 0 0 6v7zm1.5.5A.5.5 0 0 1 1 13V6a.5.5 0 0 1 .5-.5h13a.5.5 0 0 1 .5.5v7a.5.5 0 0 1-.5.5h-13z"
+        ></path>
+      </symbol>
+      <symbol id="calendar3" viewBox="0 0 16 16">
+        <path
+          d="M14 0H2a2 2 0 0 0-2 2v12a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V2a2 2 0 0 0-2-2zM1 3.857C1 3.384 1.448 3 2 3h12c.552 0 1 .384 1 .857v10.286c0 .473-.448.857-1 .857H2c-.552 0-1-.384-1-.857V3.857z"
+        ></path>
+        <path
+          d="M6.5 7a1 1 0 1 0 0-2 1 1 0 0 0 0 2zm3 0a1 1 0 1 0 0-2 1 1 0 0 0 0 2zm3 0a1 1 0 1 0 0-2 1 1 0 0 0 0 2zm-9 3a1 1 0 1 0 0-2 1 1 0 0 0 0 2zm3 0a1 1 0 1 0 0-2 1 1 0 0 0 0 2zm3 0a1 1 0 1 0 0-2 1 1 0 0 0 0 2zm3 0a1 1 0 1 0 0-2 1 1 0 0 0 0 2zm-9 3a1 1 0 1 0 0-2 1 1 0 0 0 0 2zm3 0a1 1 0 1 0 0-2 1 1 0 0 0 0 2zm3 0a1 1 0 1 0 0-2 1 1 0 0 0 0 2z"
+        ></path>
+      </symbol>
+      <symbol id="cpu-fill" viewBox="0 0 16 16">
+        <path
+          d="M6.5 6a.5.5 0 0 0-.5.5v3a.5.5 0 0 0 .5.5h3a.5.5 0 0 0 .5-.5v-3a.5.5 0 0 0-.5-.5h-3z"
+        ></path>
+        <path
+          d="M5.5.5a.5.5 0 0 0-1 0V2A2.5 2.5 0 0 0 2 4.5H.5a.5.5 0 0 0 0 1H2v1H.5a.5.5 0 0 0 0 1H2v1H.5a.5.5 0 0 0 0 1H2v1H.5a.5.5 0 0 0 0 1H2A2.5 2.5 0 0 0 4.5 14v1.5a.5.5 0 0 0 1 0V14h1v1.5a.5.5 0 0 0 1 0V14h1v1.5a.5.5 0 0 0 1 0V14h1v1.5a.5.5 0 0 0 1 0V14a2.5 2.5 0 0 0 2.5-2.5h1.5a.5.5 0 0 0 0-1H14v-1h1.5a.5.5 0 0 0 0-1H14v-1h1.5a.5.5 0 0 0 0-1H14v-1h1.5a.5.5 0 0 0 0-1H14A2.5 2.5 0 0 0 11.5 2V.5a.5.5 0 0 0-1 0V2h-1V.5a.5.5 0 0 0-1 0V2h-1V.5a.5.5 0 0 0-1 0V2h-1V.5zm1 4.5h3A1.5 1.5 0 0 1 11 6.5v3A1.5 1.5 0 0 1 9.5 11h-3A1.5 1.5 0 0 1 5 9.5v-3A1.5 1.5 0 0 1 6.5 5z"
+        ></path>
+      </symbol>
+      <symbol id="gear-fill" viewBox="0 0 16 16">
+        <path
+          d="M9.405 1.05c-.413-1.4-2.397-1.4-2.81 0l-.1.34a1.464 1.464 0 0 1-2.105.872l-.31-.17c-1.283-.698-2.686.705-1.987 1.987l.169.311c.446.82.023 1.841-.872 2.105l-.34.1c-1.4.413-1.4 2.397 0 2.81l.34.1a1.464 1.464 0 0 1 .872 2.105l-.17.31c-.698 1.283.705 2.686 1.987 1.987l.311-.169a1.464 1.464 0 0 1 2.105.872l.1.34c.413 1.4 2.397 1.4 2.81 0l.1-.34a1.464 1.464 0 0 1 2.105-.872l.31.17c1.283.698 2.686-.705 1.987-1.987l-.169-.311a1.464 1.464 0 0 1 .872-2.105l.34-.1c1.4-.413 1.4-2.397 0-2.81l-.34-.1a1.464 1.464 0 0 1-.872-2.105l.17-.31c.698-1.283-.705-2.686-1.987-1.987l-.311.169a1.464 1.464 0 0 1-2.105-.872l-.1-.34zM8 10.93a2.929 2.929 0 1 1 0-5.86 2.929 2.929 0 0 1 0 5.858z"
+        ></path>
+      </symbol>
+      <symbol id="speedometer" viewBox="0 0 16 16">
+        <path
+          d="M8 2a.5.5 0 0 1 .5.5V4a.5.5 0 0 1-1 0V2.5A.5.5 0 0 1 8 2zM3.732 3.732a.5.5 0 0 1 .707 0l.915.914a.5.5 0 1 1-.708.708l-.914-.915a.5.5 0 0 1 0-.707zM2 8a.5.5 0 0 1 .5-.5h1.586a.5.5 0 0 1 0 1H2.5A.5.5 0 0 1 2 8zm9.5 0a.5.5 0 0 1 .5-.5h1.5a.5.5 0 0 1 0 1H12a.5.5 0 0 1-.5-.5zm.754-4.246a.389.389 0 0 0-.527-.02L7.547 7.31A.91.91 0 1 0 8.85 8.569l3.434-4.297a.389.389 0 0 0-.029-.518z"
+        ></path>
+        <path
+          fill-rule="evenodd"
+          d="M6.664 15.889A8 8 0 1 1 9.336.11a8 8 0 0 1-2.672 15.78zm-4.665-4.283A11.945 11.945 0 0 1 8 10c2.186 0 4.236.585 6.001 1.606a7 7 0 1 0-12.002 0z"
+        ></path>
+      </symbol>
+      <symbol id="toggles2" viewBox="0 0 16 16">
+        <path
+          d="M9.465 10H12a2 2 0 1 1 0 4H9.465c.34-.588.535-1.271.535-2 0-.729-.195-1.412-.535-2z"
+        ></path>
+        <path
+          d="M6 15a3 3 0 1 0 0-6 3 3 0 0 0 0 6zm0 1a4 4 0 1 1 0-8 4 4 0 0 1 0 8zm.535-10a3.975 3.975 0 0 1-.409-1H4a1 1 0 0 1 0-2h2.126c.091-.355.23-.69.41-1H4a2 2 0 1 0 0 4h2.535z"
+        ></path>
+        <path d="M14 4a4 4 0 1 1-8 0 4 4 0 0 1 8 0z"></path>
+      </symbol>
+      <symbol id="tools" viewBox="0 0 16 16">
+        <path
+          d="M1 0L0 1l2.2 3.081a1 1 0 0 0 .815.419h.07a1 1 0 0 1 .708.293l2.675 2.675-2.617 2.654A3.003 3.003 0 0 0 0 13a3 3 0 1 0 5.878-.851l2.654-2.617.968.968-.305.914a1 1 0 0 0 .242 1.023l3.356 3.356a1 1 0 0 0 1.414 0l1.586-1.586a1 1 0 0 0 0-1.414l-3.356-3.356a1 1 0 0 0-1.023-.242L10.5 9.5l-.96-.96 2.68-2.643A3.005 3.005 0 0 0 16 3c0-.269-.035-.53-.102-.777l-2.14 2.141L12 4l-.364-1.757L13.777.102a3 3 0 0 0-3.675 3.68L7.462 6.46 4.793 3.793a1 1 0 0 1-.293-.707v-.071a1 1 0 0 0-.419-.814L1 0zm9.646 10.646a.5.5 0 0 1 .708 0l3 3a.5.5 0 0 1-.708.708l-3-3a.5.5 0 0 1 0-.708zM3 11l.471.242.529.026.287.445.445.287.026.529L5 13l-.242.471-.026.529-.445.287-.287.445-.529.026L3 15l-.471-.242L2 14.732l-.287-.445L1.268 14l-.026-.529L1 13l.242-.471.026-.529.445-.287.287-.445.529-.026L3 11z"
+        ></path>
+      </symbol>
+      <symbol id="chevron-right" viewBox="0 0 16 16">
+        <path
+          fill-rule="evenodd"
+          d="M4.646 1.646a.5.5 0 0 1 .708 0l6 6a.5.5 0 0 1 0 .708l-6 6a.5.5 0 0 1-.708-.708L10.293 8 4.646 2.354a.5.5 0 0 1 0-.708z"
+        ></path>
+      </symbol>
+      <symbol id="geo-fill" viewBox="0 0 16 16">
+        <path
+          fill-rule="evenodd"
+          d="M4 4a4 4 0 1 1 4.5 3.969V13.5a.5.5 0 0 1-1 0V7.97A4 4 0 0 1 4 3.999zm2.493 8.574a.5.5 0 0 1-.411.575c-.712.118-1.28.295-1.655.493a1.319 1.319 0 0 0-.37.265.301.301 0 0 0-.057.09V14l.002.008a.147.147 0 0 0 .016.033.617.617 0 0 0 .145.15c.165.13.435.27.813.395.751.25 1.82.414 3.024.414s2.273-.163 3.024-.414c.378-.126.648-.265.813-.395a.619.619 0 0 0 .146-.15.148.148 0 0 0 .015-.033L12 14v-.004a.301.301 0 0 0-.057-.09 1.318 1.318 0 0 0-.37-.264c-.376-.198-.943-.375-1.655-.493a.5.5 0 1 1 .164-.986c.77.127 1.452.328 1.957.594C12.5 13 13 13.4 13 14c0 .426-.26.752-.544.977-.29.228-.68.413-1.116.558-.878.293-2.059.465-3.34.465-1.281 0-2.462-.172-3.34-.465-.436-.145-.826-.33-1.116-.558C3.26 14.752 3 14.426 3 14c0-.599.5-1 .961-1.243.505-.266 1.187-.467 1.957-.594a.5.5 0 0 1 .575.411z"
+        ></path>
+      </symbol>
+      <symbol id="arrow-right-short" viewBox="0 0 16 16">
+        <path
+          fill-rule="evenodd"
+          d="M4 8a.5.5 0 0 1 .5-.5h5.793L8.146 5.354a.5.5 0 1 1 .708-.708l3 3a.5.5 0 0 1 0 .708l-3 3a.5.5 0 0 1-.708-.708L10.293 8.5H4.5A.5.5 0 0 1 4 8z"
+        ></path>
+      </symbol>
+      <symbol id="check2-circle" viewBox="0 0 16 16">
+        <path
+          d="M2.5 8a5.5 5.5 0 0 1 8.25-4.764.5.5 0 0 0 .5-.866A6.5 6.5 0 1 0 14.5 8a.5.5 0 0 0-1 0 5.5 5.5 0 1 1-11 0z"
+        ></path>
+        <path
+          d="M15.354 3.354a.5.5 0 0 0-.708-.708L8 9.293 5.354 6.646a.5.5 0 1 0-.708.708l3 3a.5.5 0 0 0 .708 0l7-7z"
+        ></path>
+      </symbol>
+    </svg>
+<section id="home-00" class="mb-5 card">
+  <div class="d-flex align-items-center gap-2 card-header">
+    <span class="badge text-bg-secondary">HOME-00</span>
+    <small class="text-body-secondary">Page index</small>
+  </div>
+  <div class="card-body">
+    <!-- block:start HOME-00 | name: Page index | src: ref/src/site/src/content/docs/components/list-group.mdx:41-48 | ux: NN/g (F/Z scanning patterns) -->
+<div class="list-group">
+  <a href="headers.html" class="list-group-item list-group-item-action">Headers</a>
+  <a href="footers.html" class="list-group-item list-group-item-action">Rodapés</a>
+  <a href="navigation.html" class="list-group-item list-group-item-action">Navegação</a>
+  <a href="index.html" class="list-group-item list-group-item-action active" aria-current="true">Início</a>
+  <a href="article.html" class="list-group-item list-group-item-action">Artigo</a>
+  <a href="layouts.html" class="list-group-item list-group-item-action">Layouts</a>
+  <a href="cards.html" class="list-group-item list-group-item-action">Cards</a>
+  <a href="carousel.html" class="list-group-item list-group-item-action">Carrossel</a>
+  <a href="media.html" class="list-group-item list-group-item-action">Mídia</a>
+  <a href="maps.html" class="list-group-item list-group-item-action">Mapas</a>
+  <a href="components.html" class="list-group-item list-group-item-action">Componentes</a>
+  <a href="contact.html" class="list-group-item list-group-item-action">Contato</a>
+  <a href="theme.html" class="list-group-item list-group-item-action">Tema</a>
+</div>
+    <!-- block:end HOME-00 -->
+  </div>
+</section>
+<section id="home-01" class="mb-5 card">
+  <div class="d-flex align-items-center gap-2 card-header">
+    <span class="badge text-bg-secondary">HOME-01</span>
+    <small class="text-body-secondary">Centered hero</small>
+  </div>
+  <div class="card-body">
+    <!-- block:start HOME-01 | name: Centered hero | src: ref/examples/heroes/index.html:194-219 | ux: Bootstrap example; NN/g (hero images) -->
+      <div class="px-4 py-5 my-5 text-center">
+        <img
+          class="d-block mx-auto mb-4"
+          src="assets/img/logo-01.svg"
+          alt=""
+          width="72"
+          height="57"
+        />
+        <h1 class="display-5 fw-bold text-body-emphasis">Lorem ipsum</h1>
+        <div class="col-lg-6 mx-auto">
+          <p class="lead mb-4">
+            Dolor sit amet consectetur adipiscing elit sed do eiusmod tempor incididunt ut labore et dolore magna aliqua enim ad minim veniam quis nostrud exercitation ullamco laboris nisi aliquip ex ea commodo consequat.
+          </p>
+          <div class="d-grid gap-2 d-sm-flex justify-content-sm-center">
+            <button type="button" class="btn btn-primary btn-lg px-4 gap-3">
+              Botão primário
+            </button>
+            <button type="button" class="btn btn-outline-secondary btn-lg px-4">
+              Secundário
+            </button>
+          </div>
+        </div>
+      </div>
+    <!-- block:end HOME-01 -->
+  </div>
+</section>
+<section id="home-02" class="mb-5 card">
+  <div class="d-flex align-items-center gap-2 card-header">
+    <span class="badge text-bg-secondary">HOME-02</span>
+    <small class="text-body-secondary">Centered screenshot hero</small>
+  </div>
+  <div class="card-body">
+    <!-- block:start HOME-02 | name: Centered screenshot hero | src: ref/examples/heroes/index.html:221-253 | ux: Bootstrap example; NN/g (hero images) -->
+      <div class="px-4 pt-5 my-5 text-center border-bottom">
+        <h1 class="display-4 fw-bold text-body-emphasis">
+          Duis aute
+        </h1>
+        <div class="col-lg-6 mx-auto">
+          <p class="lead mb-4">
+            Irure in reprehenderit voluptate velit esse cillum fugiat nulla pariatur excepteur sint occaecat cupidatat non proident sunt culpa officia deserunt mollit anim id est laborum lorem ipsum dolor sit amet consectetur adipiscing.
+          </p>
+          <div class="d-grid gap-2 d-sm-flex justify-content-sm-center mb-5">
+            <button type="button" class="btn btn-primary btn-lg px-4 me-sm-3">
+              Botão primário
+            </button>
+            <button type="button" class="btn btn-outline-secondary btn-lg px-4">
+              Secundário
+            </button>
+          </div>
+        </div>
+        <div class="overflow-hidden" style="max-height: 30vh">
+          <div class="container px-5">
+            <img
+              src="assets/img/landscape-01.jpg"
+              class="img-fluid border rounded-3 shadow-lg mb-4"
+              alt="Imagem de exemplo"
+              width="700"
+              height="500"
+              loading="lazy"
+            />
+          </div>
+        </div>
+      </div>
+    <!-- block:end HOME-02 -->
+  </div>
+</section>
+<section id="home-03" class="mb-5 card">
+  <div class="d-flex align-items-center gap-2 card-header">
+    <span class="badge text-bg-secondary">HOME-03</span>
+    <small class="text-body-secondary">Left-aligned hero with image</small>
+  </div>
+  <div class="card-body">
+    <!-- block:start HOME-03 | name: Left-aligned hero with image | src: ref/examples/heroes/index.html:255-290 | ux: Bootstrap example; NN/g (hero images) -->
+      <div class="container col-xxl-8 px-4 py-5">
+        <div class="row flex-lg-row-reverse align-items-center g-5 py-5">
+          <div class="col-10 col-sm-8 col-lg-6">
+            <img
+              src="assets/img/landscape-02.jpg"
+              class="d-block mx-lg-auto img-fluid"
+              alt="Temas do Bootstrap"
+              width="700"
+              height="500"
+              loading="lazy"
+            />
+          </div>
+          <div class="col-lg-6">
+            <h1 class="display-5 fw-bold text-body-emphasis lh-1 mb-3">
+              Elit sed do eiusmod tempor
+            </h1>
+            <p class="lead">
+              Incididunt ut labore et dolore magna aliqua enim ad minim veniam quis nostrud exercitation ullamco laboris nisi aliquip ex ea commodo consequat duis aute irure in reprehenderit voluptate velit esse cillum fugiat.
+            </p>
+            <div class="d-grid gap-2 d-md-flex justify-content-md-start">
+              <button type="button" class="btn btn-primary btn-lg px-4 me-md-2">
+                Primário
+              </button>
+              <button
+                type="button"
+                class="btn btn-outline-secondary btn-lg px-4"
+              >
+                Padrão
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+    <!-- block:end HOME-03 -->
+  </div>
+</section>
+<section id="home-04" class="mb-5 card">
+  <div class="d-flex align-items-center gap-2 card-header">
+    <span class="badge text-bg-secondary">HOME-04</span>
+    <small class="text-body-secondary">Sign-up form hero</small>
+  </div>
+  <div class="card-body">
+    <!-- block:start HOME-04 | name: Sign-up form hero | src: ref/examples/heroes/index.html:292-340 | ux: Bootstrap example; NN/g (hero images) -->
+      <div class="container col-xl-10 col-xxl-8 px-4 py-5">
+        <div class="row align-items-center g-lg-5 py-5">
+          <div class="col-lg-7 text-center text-lg-start">
+            <h1 class="display-4 fw-bold lh-1 text-body-emphasis mb-3">
+              Nulla pariatur excepteur sint occaecat
+            </h1>
+            <p class="col-lg-10 fs-4">
+              Cupidatat non proident sunt culpa officia deserunt mollit anim id est laborum lorem ipsum dolor sit amet consectetur adipiscing elit sed do eiusmod tempor incididunt ut labore et dolore magna aliqua enim.
+            </p>
+          </div>
+          <div class="col-md-10 mx-auto col-lg-5">
+            <form class="p-4 p-md-5 border rounded-3 bg-body-tertiary">
+              <div class="form-floating mb-3">
+                <input
+                  type="email"
+                  class="form-control"
+                  id="floatingInput"
+                  placeholder="name@example.com"
+                />
+                <label for="floatingInput">Endereço de e-mail</label>
+              </div>
+              <div class="form-floating mb-3">
+                <input
+                  type="password"
+                  class="form-control"
+                  id="floatingPassword"
+                  placeholder="Senha"
+                />
+                <label for="floatingPassword">Senha</label>
+              </div>
+              <div class="checkbox mb-3">
+                <label>
+                  <input type="checkbox" value="remember-me" /> Lembrar de mim
+                </label>
+              </div>
+              <button class="w-100 btn btn-lg btn-primary" type="submit">
+                Cadastrar
+              </button>
+              <hr class="my-4" />
+              <small class="text-body-secondary"
+                >Ad minim veniam quis nostrud exercitation ullamco laboris nisi aliquip ex.</small
+              >
+            </form>
+          </div>
+        </div>
+      </div>
+    <!-- block:end HOME-04 -->
+  </div>
+</section>
+<section id="home-05" class="mb-5 card">
+  <div class="d-flex align-items-center gap-2 card-header">
+    <span class="badge text-bg-secondary">HOME-05</span>
+    <small class="text-body-secondary">Border hero with cropped image</small>
+  </div>
+  <div class="card-body">
+    <!-- block:start HOME-05 | name: Border hero with cropped image | src: ref/examples/heroes/index.html:342-382 | ux: Bootstrap example; NN/g (hero images) -->
+      <div class="container my-5">
+        <div
+          class="row p-4 pb-0 pe-lg-0 pt-lg-5 align-items-center rounded-3 border shadow-lg"
+        >
+          <div class="col-lg-7 p-3 p-lg-5 pt-lg-3">
+            <h1 class="display-4 fw-bold lh-1 text-body-emphasis">
+              Ea commodo consequat duis aute irure in
+            </h1>
+            <p class="lead">
+              Reprehenderit voluptate velit esse cillum fugiat nulla pariatur excepteur sint occaecat cupidatat non proident sunt culpa officia deserunt mollit anim id est laborum lorem ipsum dolor sit amet consectetur adipiscing elit sed.
+            </p>
+            <div
+              class="d-grid gap-2 d-md-flex justify-content-md-start mb-4 mb-lg-3"
+            >
+              <button
+                type="button"
+                class="btn btn-primary btn-lg px-4 me-md-2 fw-bold"
+              >
+                Primário
+              </button>
+              <button
+                type="button"
+                class="btn btn-outline-secondary btn-lg px-4"
+              >
+                Padrão
+              </button>
+            </div>
+          </div>
+          <div class="col-lg-4 offset-lg-1 p-0 overflow-hidden shadow-lg">
+            <img
+              class="rounded-lg-3"
+              src="assets/img/landscape-01.jpg"
+              alt=""
+              width="720"
+            />
+          </div>
+        </div>
+      </div>
+    <!-- block:end HOME-05 -->
+  </div>
+</section>
+<section id="home-06" class="mb-5 card">
+  <div class="d-flex align-items-center gap-2 card-header">
+    <span class="badge text-bg-secondary">HOME-06</span>
+    <small class="text-body-secondary">Dark color hero</small>
+  </div>
+  <div class="card-body">
+    <!-- block:start HOME-06 | name: Dark color hero | src: ref/examples/heroes/index.html:384-407 | ux: Bootstrap example; NN/g (hero images) -->
+      <div class="bg-dark text-secondary px-4 py-5 text-center">
+        <div class="py-5">
+          <h1 class="display-5 fw-bold text-white">Do eiusmod tempor</h1>
+          <div class="col-lg-6 mx-auto">
+            <p class="fs-5 mb-4">
+              Incididunt ut labore et dolore magna aliqua enim ad minim veniam quis nostrud exercitation ullamco laboris nisi aliquip ex ea commodo consequat duis aute irure in reprehenderit voluptate velit esse cillum fugiat.
+            </p>
+            <div class="d-grid gap-2 d-sm-flex justify-content-sm-center">
+              <button
+                type="button"
+                class="btn btn-outline-info btn-lg px-4 me-sm-3 fw-bold"
+              >
+                Botão personalizado
+              </button>
+              <button type="button" class="btn btn-outline-light btn-lg px-4">
+                Secundário
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+    <!-- block:end HOME-06 -->
+  </div>
+</section>
+<section id="home-07" class="mb-5 card">
+  <div class="d-flex align-items-center gap-2 card-header">
+    <span class="badge text-bg-secondary">HOME-07</span>
+    <small class="text-body-secondary">Columns with icons</small>
+  </div>
+  <div class="card-body">
+    <!-- block:start HOME-07 | name: Columns with icons | src: ref/examples/features/index.html:291-358 | ux: Bootstrap example; NN/g (F/Z scanning patterns) -->
+      <div class="container px-4 py-5" id="featured-3">
+        <h2 class="pb-2 border-bottom">Nulla pariatur excepteur</h2>
+        <div class="row g-4 py-5 row-cols-1 row-cols-lg-3">
+          <div class="feature col">
+            <div
+              class="feature-icon d-inline-flex align-items-center justify-content-center text-bg-primary bg-gradient fs-2 mb-3"
+            >
+              <svg class="bi" width="1em" height="1em" aria-hidden="true">
+                <use xlink:href="#collection"></use>
+              </svg>
+            </div>
+            <h3 class="fs-2 text-body-emphasis">Sint occaecat</h3>
+            <p>
+              Cupidatat non proident sunt culpa officia deserunt mollit anim id est laborum lorem ipsum dolor sit amet consectetur adipiscing elit sed do eiusmod tempor incididunt ut labore et.
+            </p>
+            <a href="#" class="icon-link">
+              Chamada para ação
+              <svg class="bi" aria-hidden="true">
+                <use xlink:href="#chevron-right"></use>
+              </svg>
+            </a>
+          </div>
+          <div class="feature col">
+            <div
+              class="feature-icon d-inline-flex align-items-center justify-content-center text-bg-primary bg-gradient fs-2 mb-3"
+            >
+              <svg class="bi" width="1em" height="1em" aria-hidden="true">
+                <use xlink:href="#people-circle"></use>
+              </svg>
+            </div>
+            <h3 class="fs-2 text-body-emphasis">Dolore magna</h3>
+            <p>
+              Aliqua enim ad minim veniam quis nostrud exercitation ullamco laboris nisi aliquip ex ea commodo consequat duis aute irure in reprehenderit voluptate velit esse cillum fugiat nulla pariatur.
+            </p>
+            <a href="#" class="icon-link">
+              Chamada para ação
+              <svg class="bi" aria-hidden="true">
+                <use xlink:href="#chevron-right"></use>
+              </svg>
+            </a>
+          </div>
+          <div class="feature col">
+            <div
+              class="feature-icon d-inline-flex align-items-center justify-content-center text-bg-primary bg-gradient fs-2 mb-3"
+            >
+              <svg class="bi" width="1em" height="1em" aria-hidden="true">
+                <use xlink:href="#toggles2"></use>
+              </svg>
+            </div>
+            <h3 class="fs-2 text-body-emphasis">Excepteur sint</h3>
+            <p>
+              Occaecat cupidatat non proident sunt culpa officia deserunt mollit anim id est laborum lorem ipsum dolor sit amet consectetur adipiscing elit sed do eiusmod tempor incididunt ut labore.
+            </p>
+            <a href="#" class="icon-link">
+              Chamada para ação
+              <svg class="bi" aria-hidden="true">
+                <use xlink:href="#chevron-right"></use>
+              </svg>
+            </a>
+          </div>
+        </div>
+      </div>
+    <!-- block:end HOME-07 -->
+  </div>
+</section>
+<section id="home-08" class="mb-5 card">
+  <div class="d-flex align-items-center gap-2 card-header">
+    <span class="badge text-bg-secondary">HOME-08</span>
+    <small class="text-body-secondary">Hanging icons</small>
+  </div>
+  <div class="card-body">
+    <!-- block:start HOME-08 | name: Hanging icons | src: ref/examples/features/index.html:360-418 | ux: Bootstrap example; NN/g (F/Z scanning patterns) -->
+      <div class="container px-4 py-5" id="hanging-icons">
+        <h2 class="pb-2 border-bottom">Et dolore</h2>
+        <div class="row g-4 py-5 row-cols-1 row-cols-lg-3">
+          <div class="col d-flex align-items-start">
+            <div
+              class="icon-square text-body-emphasis bg-body-secondary d-inline-flex align-items-center justify-content-center fs-4 flex-shrink-0 me-3"
+            >
+              <svg class="bi" width="1em" height="1em" aria-hidden="true">
+                <use xlink:href="#toggles2"></use>
+              </svg>
+            </div>
+            <div>
+              <h3 class="fs-2 text-body-emphasis">Magna aliqua</h3>
+              <p>
+                Enim ad minim veniam quis nostrud exercitation ullamco laboris nisi aliquip ex ea commodo consequat duis aute irure in reprehenderit voluptate velit esse cillum fugiat nulla pariatur excepteur.
+              </p>
+              <a href="#" class="btn btn-primary"> Botão primário </a>
+            </div>
+          </div>
+          <div class="col d-flex align-items-start">
+            <div
+              class="icon-square text-body-emphasis bg-body-secondary d-inline-flex align-items-center justify-content-center fs-4 flex-shrink-0 me-3"
+            >
+              <svg class="bi" width="1em" height="1em" aria-hidden="true">
+                <use xlink:href="#cpu-fill"></use>
+              </svg>
+            </div>
+            <div>
+              <h3 class="fs-2 text-body-emphasis">Sint occaecat</h3>
+              <p>
+                Cupidatat non proident sunt culpa officia deserunt mollit anim id est laborum lorem ipsum dolor sit amet consectetur adipiscing elit sed do eiusmod tempor incididunt ut labore et.
+              </p>
+              <a href="#" class="btn btn-primary"> Botão primário </a>
+            </div>
+          </div>
+          <div class="col d-flex align-items-start">
+            <div
+              class="icon-square text-body-emphasis bg-body-secondary d-inline-flex align-items-center justify-content-center fs-4 flex-shrink-0 me-3"
+            >
+              <svg class="bi" width="1em" height="1em" aria-hidden="true">
+                <use xlink:href="#tools"></use>
+              </svg>
+            </div>
+            <div>
+              <h3 class="fs-2 text-body-emphasis">Dolore magna</h3>
+              <p>
+                Aliqua enim ad minim veniam quis nostrud exercitation ullamco laboris nisi aliquip ex ea commodo consequat duis aute irure in reprehenderit voluptate velit esse cillum fugiat nulla pariatur.
+              </p>
+              <a href="#" class="btn btn-primary"> Botão primário </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    <!-- block:end HOME-08 -->
+  </div>
+</section>
+<section id="home-09" class="mb-5 card">
+  <div class="d-flex align-items-center gap-2 card-header">
+    <span class="badge text-bg-secondary">HOME-09</span>
+    <small class="text-body-secondary">Custom cards</small>
+  </div>
+  <div class="card-body">
+    <!-- block:start HOME-09 | name: Custom cards | src: ref/examples/features/index.html:420-569 | ux: Bootstrap example; NN/g (F/Z scanning patterns) -->
+      <div class="container px-4 py-5" id="custom-cards">
+        <h2 class="pb-2 border-bottom">Excepteur sint</h2>
+        <div class="row row-cols-1 row-cols-lg-3 align-items-stretch g-4 py-5">
+          <div class="col">
+            <div
+              class="card card-cover h-100 overflow-hidden text-bg-dark rounded-4 shadow-lg"
+              style="background-image: url(&quot;assets/img/portrait-01.jpg&quot;)"
+            >
+              <div
+                class="d-flex flex-column h-100 p-5 pb-3 text-white text-shadow-1"
+              >
+                <h3 class="pt-5 mt-5 mb-4 display-6 lh-1 fw-bold">
+                  Occaecat cupidatat non proident
+                </h3>
+                <ul class="d-flex list-unstyled mt-auto">
+                  <li class="me-auto">
+                    <img
+                      src="assets/img/square-01.jpg"
+                      alt="Avatar"
+                      width="32"
+                      height="32"
+                      class="rounded-circle border border-white"
+                    />
+                  </li>
+                  <li class="d-flex align-items-center me-3">
+                    <svg
+                      class="bi me-2"
+                      width="1em"
+                      height="1em"
+                      role="img"
+                      aria-label="Local"
+                    >
+                      <use xlink:href="#geo-fill"></use>
+                    </svg>
+                    <small>Sunt</small>
+                  </li>
+                  <li class="d-flex align-items-center">
+                    <svg
+                      class="bi me-2"
+                      width="1em"
+                      height="1em"
+                      role="img"
+                      aria-label="Duração"
+                    >
+                      <use xlink:href="#calendar3"></use>
+                    </svg>
+                    <small>culpa</small>
+                  </li>
+                </ul>
+              </div>
+            </div>
+          </div>
+          <div class="col">
+            <div
+              class="card card-cover h-100 overflow-hidden text-bg-dark rounded-4 shadow-lg"
+              style="background-image: url(&quot;assets/img/portrait-02.jpg&quot;)"
+            >
+              <div
+                class="d-flex flex-column h-100 p-5 pb-3 text-white text-shadow-1"
+              >
+                <h3 class="pt-5 mt-5 mb-4 display-6 lh-1 fw-bold">
+                  Officia deserunt mollit anim id est laborum lorem
+                </h3>
+                <ul class="d-flex list-unstyled mt-auto">
+                  <li class="me-auto">
+                    <img
+                      src="assets/img/square-01.jpg"
+                      alt="Avatar"
+                      width="32"
+                      height="32"
+                      class="rounded-circle border border-white"
+                    />
+                  </li>
+                  <li class="d-flex align-items-center me-3">
+                    <svg
+                      class="bi me-2"
+                      width="1em"
+                      height="1em"
+                      role="img"
+                      aria-label="Local"
+                    >
+                      <use xlink:href="#geo-fill"></use>
+                    </svg>
+                    <small>Ipsum</small>
+                  </li>
+                  <li class="d-flex align-items-center">
+                    <svg
+                      class="bi me-2"
+                      width="1em"
+                      height="1em"
+                      role="img"
+                      aria-label="Duração"
+                    >
+                      <use xlink:href="#calendar3"></use>
+                    </svg>
+                    <small>dolor</small>
+                  </li>
+                </ul>
+              </div>
+            </div>
+          </div>
+          <div class="col">
+            <div
+              class="card card-cover h-100 overflow-hidden text-bg-dark rounded-4 shadow-lg"
+              style="background-image: url(&quot;assets/img/portrait-03.jpg&quot;)"
+            >
+              <div class="d-flex flex-column h-100 p-5 pb-3 text-shadow-1">
+                <h3 class="pt-5 mt-5 mb-4 display-6 lh-1 fw-bold">
+                  Sit amet consectetur adipiscing elit
+                </h3>
+                <ul class="d-flex list-unstyled mt-auto">
+                  <li class="me-auto">
+                    <img
+                      src="assets/img/square-01.jpg"
+                      alt="Avatar"
+                      width="32"
+                      height="32"
+                      class="rounded-circle border border-white"
+                    />
+                  </li>
+                  <li class="d-flex align-items-center me-3">
+                    <svg
+                      class="bi me-2"
+                      width="1em"
+                      height="1em"
+                      role="img"
+                      aria-label="Local"
+                    >
+                      <use xlink:href="#geo-fill"></use>
+                    </svg>
+                    <small>Sed</small>
+                  </li>
+                  <li class="d-flex align-items-center">
+                    <svg
+                      class="bi me-2"
+                      width="1em"
+                      height="1em"
+                      role="img"
+                      aria-label="Duração"
+                    >
+                      <use xlink:href="#calendar3"></use>
+                    </svg>
+                    <small>do</small>
+                  </li>
+                </ul>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    <!-- block:end HOME-09 -->
+  </div>
+</section>
+<section id="home-10" class="mb-5 card">
+  <div class="d-flex align-items-center gap-2 card-header">
+    <span class="badge text-bg-secondary">HOME-10</span>
+    <small class="text-body-secondary">Icon grid</small>
+  </div>
+  <div class="card-body">
+    <!-- block:start HOME-10 | name: Icon grid | src: ref/examples/features/index.html:571-721 | ux: Bootstrap example; NN/g (F/Z scanning patterns) -->
+      <div class="container px-4 py-5" id="icon-grid">
+        <h2 class="pb-2 border-bottom">Eiusmod tempor</h2>
+        <div
+          class="row row-cols-1 row-cols-sm-2 row-cols-md-3 row-cols-lg-4 g-4 py-5"
+        >
+          <div class="col d-flex align-items-start">
+            <svg
+              class="bi text-body-secondary flex-shrink-0 me-3"
+              width="1.75em"
+              height="1.75em"
+              aria-hidden="true"
+            >
+              <use xlink:href="#bootstrap"></use>
+            </svg>
+            <div>
+              <h3 class="fw-bold mb-0 fs-4 text-body-emphasis">
+                Incididunt ut
+              </h3>
+              <p>
+                Labore et dolore magna aliqua enim ad minim veniam quis.
+              </p>
+            </div>
+          </div>
+          <div class="col d-flex align-items-start">
+            <svg
+              class="bi text-body-secondary flex-shrink-0 me-3"
+              width="1.75em"
+              height="1.75em"
+              aria-hidden="true"
+            >
+              <use xlink:href="#cpu-fill"></use>
+            </svg>
+            <div>
+              <h3 class="fw-bold mb-0 fs-4 text-body-emphasis">
+                Nostrud exercitation
+              </h3>
+              <p>
+                Ullamco laboris nisi aliquip ex ea commodo consequat duis aute.
+              </p>
+            </div>
+          </div>
+          <div class="col d-flex align-items-start">
+            <svg
+              class="bi text-body-secondary flex-shrink-0 me-3"
+              width="1.75em"
+              height="1.75em"
+              aria-hidden="true"
+            >
+              <use xlink:href="#calendar3"></use>
+            </svg>
+            <div>
+              <h3 class="fw-bold mb-0 fs-4 text-body-emphasis">
+                Irure in
+              </h3>
+              <p>
+                Reprehenderit voluptate velit esse cillum fugiat nulla pariatur excepteur sint.
+              </p>
+            </div>
+          </div>
+          <div class="col d-flex align-items-start">
+            <svg
+              class="bi text-body-secondary flex-shrink-0 me-3"
+              width="1.75em"
+              height="1.75em"
+              aria-hidden="true"
+            >
+              <use xlink:href="#home"></use>
+            </svg>
+            <div>
+              <h3 class="fw-bold mb-0 fs-4 text-body-emphasis">
+                Occaecat cupidatat
+              </h3>
+              <p>
+                Non proident sunt culpa officia deserunt mollit anim id est.
+              </p>
+            </div>
+          </div>
+          <div class="col d-flex align-items-start">
+            <svg
+              class="bi text-body-secondary flex-shrink-0 me-3"
+              width="1.75em"
+              height="1.75em"
+              aria-hidden="true"
+            >
+              <use xlink:href="#speedometer2"></use>
+            </svg>
+            <div>
+              <h3 class="fw-bold mb-0 fs-4 text-body-emphasis">
+                Laborum lorem
+              </h3>
+              <p>
+                Ipsum dolor sit amet consectetur adipiscing elit sed do eiusmod.
+              </p>
+            </div>
+          </div>
+          <div class="col d-flex align-items-start">
+            <svg
+              class="bi text-body-secondary flex-shrink-0 me-3"
+              width="1.75em"
+              height="1.75em"
+              aria-hidden="true"
+            >
+              <use xlink:href="#toggles2"></use>
+            </svg>
+            <div>
+              <h3 class="fw-bold mb-0 fs-4 text-body-emphasis">
+                Tempor incididunt
+              </h3>
+              <p>
+                Ut labore et dolore magna aliqua enim ad minim veniam.
+              </p>
+            </div>
+          </div>
+          <div class="col d-flex align-items-start">
+            <svg
+              class="bi text-body-secondary flex-shrink-0 me-3"
+              width="1.75em"
+              height="1.75em"
+              aria-hidden="true"
+            >
+              <use xlink:href="#geo-fill"></use>
+            </svg>
+            <div>
+              <h3 class="fw-bold mb-0 fs-4 text-body-emphasis">
+                Quis nostrud
+              </h3>
+              <p>
+                Exercitation ullamco laboris nisi aliquip ex ea commodo consequat duis.
+              </p>
+            </div>
+          </div>
+          <div class="col d-flex align-items-start">
+            <svg
+              class="bi text-body-secondary flex-shrink-0 me-3"
+              width="1.75em"
+              height="1.75em"
+              aria-hidden="true"
+            >
+              <use xlink:href="#tools"></use>
+            </svg>
+            <div>
+              <h3 class="fw-bold mb-0 fs-4 text-body-emphasis">
+                Aute irure
+              </h3>
+              <p>
+                In reprehenderit voluptate velit esse cillum fugiat nulla pariatur excepteur.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    <!-- block:end HOME-10 -->
+  </div>
+</section>
+<section id="home-11" class="mb-5 card">
+  <div class="d-flex align-items-center gap-2 card-header">
+    <span class="badge text-bg-secondary">HOME-11</span>
+    <small class="text-body-secondary">Features with title</small>
+  </div>
+  <div class="card-body">
+    <!-- block:start HOME-11 | name: Features with title | src: ref/examples/features/index.html:723-804 | ux: Bootstrap example; NN/g (F/Z scanning patterns) -->
+      <div class="container px-4 py-5">
+        <h2 class="pb-2 border-bottom">Sint occaecat cupidatat</h2>
+        <div
+          class="row row-cols-1 row-cols-md-2 align-items-md-center g-5 py-5"
+        >
+          <div class="col d-flex flex-column align-items-start gap-2">
+            <h2 class="fw-bold text-body-emphasis">
+              Non proident sunt culpa officia deserunt
+            </h2>
+            <p class="text-body-secondary">
+              Mollit anim id est laborum lorem ipsum dolor sit amet consectetur adipiscing elit sed do eiusmod tempor incididunt ut labore et dolore magna aliqua enim ad minim veniam.
+            </p>
+            <a href="#" class="btn btn-primary btn-lg">Botão primário</a>
+          </div>
+          <div class="col">
+            <div class="row row-cols-1 row-cols-sm-2 g-4">
+              <div class="col d-flex flex-column gap-2">
+                <div
+                  class="feature-icon-small d-inline-flex align-items-center justify-content-center text-bg-primary bg-gradient fs-4 rounded-3"
+                >
+                  <svg class="bi" width="1em" height="1em" aria-hidden="true">
+                    <use xlink:href="#collection"></use>
+                  </svg>
+                </div>
+                <h4 class="fw-semibold mb-0 text-body-emphasis">
+                  Quis nostrud
+                </h4>
+                <p class="text-body-secondary">
+                  Exercitation ullamco laboris nisi aliquip ex ea commodo consequat duis.
+                </p>
+              </div>
+              <div class="col d-flex flex-column gap-2">
+                <div
+                  class="feature-icon-small d-inline-flex align-items-center justify-content-center text-bg-primary bg-gradient fs-4 rounded-3"
+                >
+                  <svg class="bi" width="1em" height="1em" aria-hidden="true">
+                    <use xlink:href="#gear-fill"></use>
+                  </svg>
+                </div>
+                <h4 class="fw-semibold mb-0 text-body-emphasis">
+                  Aute irure
+                </h4>
+                <p class="text-body-secondary">
+                  In reprehenderit voluptate velit esse cillum fugiat nulla pariatur excepteur.
+                </p>
+              </div>
+              <div class="col d-flex flex-column gap-2">
+                <div
+                  class="feature-icon-small d-inline-flex align-items-center justify-content-center text-bg-primary bg-gradient fs-4 rounded-3"
+                >
+                  <svg class="bi" width="1em" height="1em" aria-hidden="true">
+                    <use xlink:href="#speedometer"></use>
+                  </svg>
+                </div>
+                <h4 class="fw-semibold mb-0 text-body-emphasis">
+                  Sint occaecat
+                </h4>
+                <p class="text-body-secondary">
+                  Cupidatat non proident sunt culpa officia deserunt mollit anim id.
+                </p>
+              </div>
+              <div class="col d-flex flex-column gap-2">
+                <div
+                  class="feature-icon-small d-inline-flex align-items-center justify-content-center text-bg-primary bg-gradient fs-4 rounded-3"
+                >
+                  <svg class="bi" width="1em" height="1em" aria-hidden="true">
+                    <use xlink:href="#table"></use>
+                  </svg>
+                </div>
+                <h4 class="fw-semibold mb-0 text-body-emphasis">
+                  Est laborum
+                </h4>
+                <p class="text-body-secondary">
+                  Lorem ipsum dolor sit amet consectetur adipiscing elit sed do.
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    <!-- block:end HOME-11 -->
+  </div>
+</section>
+<section id="home-12" class="mb-5 card">
+  <div class="d-flex align-items-center gap-2 card-header">
+    <span class="badge text-bg-secondary">HOME-12</span>
+    <small class="text-body-secondary">Jumbotron with icon</small>
+  </div>
+  <div class="card-body">
+    <!-- block:start HOME-12 | name: Jumbotron with icon | src: ref/examples/jumbotrons/index.html:216-251 | ux: Bootstrap example; NN/g (hero images) -->
+    <div class="container my-5">
+      <div class="p-5 text-center bg-body-tertiary rounded-3">
+        <svg
+          class="bi mt-4 mb-3"
+          style="color: var(--bs-indigo)"
+          width="100"
+          height="100"
+          aria-hidden="true"
+        >
+          <use xlink:href="#bootstrap"></use>
+        </svg>
+        <h1 class="text-body-emphasis">Eiusmod tempor incididunt</h1>
+        <p class="col-lg-8 mx-auto fs-5 text-muted">
+          Ut labore et dolore magna aliqua enim ad minim veniam quis nostrud exercitation ullamco laboris nisi aliquip ex ea commodo consequat duis
+          <code>.col-*</code> aute irure in reprehenderit voluptate velit esse.
+        </p>
+        <div class="d-inline-flex gap-2 mb-5">
+          <button
+            class="d-inline-flex align-items-center btn btn-primary btn-lg px-4 rounded-pill"
+            type="button"
+          >
+            Chamada para ação
+            <svg class="bi ms-2" width="24" height="24" aria-hidden="true">
+              <use xlink:href="#arrow-right-short"></use>
+            </svg>
+          </button>
+          <button
+            class="btn btn-outline-secondary btn-lg px-4 rounded-pill"
+            type="button"
+          >
+            Link secundário
+          </button>
+        </div>
+      </div>
+    </div>
+    <!-- block:end HOME-12 -->
+  </div>
+</section>
+<section id="home-13" class="mb-5 card">
+  <div class="d-flex align-items-center gap-2 card-header">
+    <span class="badge text-bg-secondary">HOME-13</span>
+    <small class="text-body-secondary">Placeholder jumbotron</small>
+  </div>
+  <div class="card-body">
+    <!-- block:start HOME-13 | name: Placeholder jumbotron | src: ref/examples/jumbotrons/index.html:253-276 | ux: Bootstrap example; NN/g (hero images) -->
+    <div class="container my-5">
+      <div
+        class="position-relative p-5 text-center text-muted bg-body border border-dashed rounded-5"
+      >
+        <button
+          type="button"
+          class="position-absolute top-0 end-0 p-3 m-3 btn-close bg-secondary bg-opacity-10 rounded-pill"
+          aria-label="Fechar"
+        ></button>
+        <svg class="bi mt-5 mb-3" width="48" height="48" aria-hidden="true">
+          <use xlink:href="#check2-circle"></use>
+        </svg>
+        <h1 class="text-body-emphasis">Cillum fugiat</h1>
+        <p class="col-lg-6 mx-auto mb-4">
+          Nulla pariatur excepteur sint occaecat cupidatat non proident sunt culpa officia deserunt mollit anim id est laborum lorem ipsum dolor sit amet consectetur adipiscing elit sed do eiusmod tempor incididunt ut labore et dolore magna aliqua enim ad minim.
+        </p>
+        <button class="btn btn-primary px-5 mb-5" type="button">
+          Chamada para ação
+        </button>
+      </div>
+    </div>
+    <!-- block:end HOME-13 -->
+  </div>
+</section>
+<section id="home-14" class="mb-5 card">
+  <div class="d-flex align-items-center gap-2 card-header">
+    <span class="badge text-bg-secondary">HOME-14</span>
+    <small class="text-body-secondary">Full-width jumbotron</small>
+  </div>
+  <div class="card-body">
+    <!-- block:start HOME-14 | name: Full-width jumbotron | src: ref/examples/jumbotrons/index.html:278-290 | ux: Bootstrap example; NN/g (hero images) -->
+    <div class="my-5">
+      <div class="p-5 text-center bg-body-tertiary">
+        <div class="container py-5">
+          <h1 class="text-body-emphasis">Veniam quis</h1>
+          <p class="col-lg-8 mx-auto lead">
+            Nostrud exercitation ullamco laboris nisi aliquip ex ea commodo consequat duis aute irure <code>.container</code> in reprehenderit voluptate velit esse cillum fugiat nulla pariatur excepteur sint occaecat cupidatat non proident sunt.
+          </p>
+        </div>
+      </div>
+    </div>
+    <!-- block:end HOME-14 -->
+  </div>
+</section>
+<section id="home-15" class="mb-5 card">
+  <div class="d-flex align-items-center gap-2 card-header">
+    <span class="badge text-bg-secondary">HOME-15</span>
+    <small class="text-body-secondary">Basic jumbotron</small>
+  </div>
+  <div class="card-body">
+    <!-- block:start HOME-15 | name: Basic jumbotron | src: ref/examples/jumbotrons/index.html:292-300 | ux: Bootstrap example; NN/g (hero images) -->
+    <div class="container my-5">
+      <div class="p-5 text-center bg-body-tertiary rounded-3">
+        <h1 class="text-body-emphasis">Culpa officia</h1>
+        <p class="lead">
+          Deserunt mollit anim id est laborum lorem ipsum dolor sit
+          <code>.container</code>amet consectetur adipiscing elit sed do.
+        </p>
+      </div>
+    </div>
+    <!-- block:end HOME-15 -->
+  </div>
+</section>
     </main>
 
     <div id="slot-footer"></div>

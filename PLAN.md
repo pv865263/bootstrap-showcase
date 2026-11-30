@@ -46,10 +46,10 @@ Closed inventory. Anything not listed here is out of scope (see `CLAUDE.md`).
 - UX: NN/g (navigation, tabs, breadcrumbs, pagination, mega/drop-down menus).
 
 ### index.html — Início
-- [ ] Page index block (`HOME-00`): list group linking to all pages.
-- [ ] Heroes: every variant from Example `heroes`.
-- [ ] Features: every variant from Example `features`.
-- [ ] Jumbotrons: every variant from Example `jumbotrons`.
+- [x] Page index block (`HOME-00`): list group linking to all pages.
+- [x] Heroes: every variant from Example `heroes`.
+- [x] Features: every variant from Example `features`.
+- [x] Jumbotrons: every variant from Example `jumbotrons`.
 - UX: NN/g (hero images, F/Z scanning patterns).
 
 ### article.html — Artigo
@@ -139,6 +139,7 @@ Images (JPG or WebP, ~1600 px wide, under 400 KB):
 - `assets/img/landscape-01..06` (16:9)
 - `assets/img/portrait-01..03` (3:4)
 - `assets/img/square-01..03` (1:1)
+- `assets/img/logo-01.svg` (copy of ref/examples/assets/brand/bootstrap-logo.svg, HOME-01)
 - `assets/img/edge-light-01..02` (very bright: sky, white walls)
 - `assets/img/edge-dark-01..02` (very dark)
 - `assets/img/edge-busy-01..02` (busy texture: foliage, crowds)
