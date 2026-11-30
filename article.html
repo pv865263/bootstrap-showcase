@@ -1,0 +1,357 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="Bootstrap 5.3.8 showcase — Artigo">
+    <title>Artigo — Bootstrap Showcase</title>
+    <link id="css-default" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <link id="css-custom" href="theme/bootstrap.min.css" rel="stylesheet" disabled>
+  </head>
+  <body>
+    <div id="slot-top"></div>
+
+    <main class="container py-5">
+      <h1>Artigo</h1>
+      <p class="lead">Componentes de leitura do Bootstrap 5.3.8 para artigos: tipografia, imagens, tabelas, trilha de navegação e paginação.</p>
+
+      <nav aria-label="Layouts de página inteira">
+        <ul class="list-unstyled">
+          <li><a href="layouts/blog.html">Blog</a></li>
+        </ul>
+      </nav>
+
+      <nav aria-label="Block index">
+        <ul class="list-unstyled">
+          <li><a href="#art-01">ART-01 — Breadcrumb 2 levels</a></li>
+          <li><a href="#art-02">ART-02 — Scrollspy list group</a></li>
+          <li><a href="#art-03">ART-03 — Heading classes</a></li>
+          <li><a href="#art-04">ART-04 — Customizing headings</a></li>
+          <li><a href="#art-05">ART-05 — Display headings</a></li>
+          <li><a href="#art-06">ART-06 — Lead</a></li>
+          <li><a href="#art-07">ART-07 — Inline text elements</a></li>
+          <li><a href="#art-08">ART-08 — Abbreviations</a></li>
+          <li><a href="#art-09">ART-09 — Blockquote</a></li>
+          <li><a href="#art-10">ART-10 — Blockquote naming a source</a></li>
+          <li><a href="#art-11">ART-11 — Blockquote centered</a></li>
+          <li><a href="#art-12">ART-12 — Blockquote end-aligned</a></li>
+          <li><a href="#art-13">ART-13 — List unstyled</a></li>
+          <li><a href="#art-14">ART-14 — List inline</a></li>
+          <li><a href="#art-15">ART-15 — Description list</a></li>
+        </ul>
+      </nav>
+
+      <!-- ART-01 -->
+      <section id="art-01" class="mb-5 card">
+        <div class="d-flex align-items-center gap-2 card-header">
+          <span class="badge text-bg-secondary">ART-01</span>
+          <small class="text-body-secondary">Breadcrumb 2 levels</small>
+        </div>
+        <div class="card-body">
+          <!-- block:start ART-01 | name: Breadcrumb 2 levels | src: ref/src/site/src/content/docs/components/breadcrumb.mdx:17-22 | ux: NN/g Navigation -->
+          <nav aria-label="Trilha de navegação">
+            <ol class="breadcrumb">
+              <li class="breadcrumb-item"><a href="index.html">Início</a></li>
+              <li class="breadcrumb-item active" aria-current="page">Artigo</li>
+            </ol>
+          </nav>
+          <!-- block:end ART-01 -->
+        </div>
+      </section>
+
+      <!-- ART-02 -->
+      <section id="art-02" class="mb-5 card">
+        <div class="d-flex align-items-center gap-2 card-header">
+          <span class="badge text-bg-secondary">ART-02</span>
+          <small class="text-body-secondary">Scrollspy list group</small>
+        </div>
+        <div class="card-body">
+          <!-- block:start ART-02 | name: Scrollspy list group | src: ref/src/site/src/content/docs/components/scrollspy.mdx:218-239 | ux: NN/g Navigation -->
+          <div class="row">
+            <div class="col-4">
+              <div id="list-example" class="list-group">
+                <a class="list-group-item list-group-item-action" href="#list-item-1">Item 1</a>
+                <a class="list-group-item list-group-item-action" href="#list-item-2">Item 2</a>
+                <a class="list-group-item list-group-item-action" href="#list-item-3">Item 3</a>
+                <a class="list-group-item list-group-item-action" href="#list-item-4">Item 4</a>
+              </div>
+            </div>
+            <div class="col-8">
+              <div data-bs-spy="scroll" data-bs-target="#list-example" data-bs-smooth-scroll="true" class="scrollspy-example" tabindex="0">
+                <h4 id="list-item-1">Item 1</h4>
+                <p>Lorem ipsum dolor sit amet consectetur adipiscing elit sed. Do eiusmod tempor incididunt ut labore et dolore magna aliqua ut enim ad minim. Veniam quis nostrud exercitation ullamco laboris. Nisi ut aliquip ex ea commodo consequat duis aute irure dolor in voluptate velit.</p>
+                <h4 id="list-item-2">Item 2</h4>
+                <p>Lorem ipsum dolor sit amet consectetur adipiscing elit sed. Do eiusmod tempor incididunt ut labore et dolore magna aliqua ut enim ad minim. Veniam quis nostrud exercitation ullamco laboris. Nisi ut aliquip ex ea commodo consequat duis aute irure dolor in voluptate velit.</p>
+                <h4 id="list-item-3">Item 3</h4>
+                <p>Lorem ipsum dolor sit amet consectetur adipiscing elit sed. Do eiusmod tempor incididunt ut labore et dolore magna aliqua ut enim ad minim. Veniam quis nostrud exercitation ullamco laboris. Nisi ut aliquip ex ea commodo consequat duis aute irure dolor in voluptate velit.</p>
+                <h4 id="list-item-4">Item 4</h4>
+                <p>Lorem ipsum dolor sit amet consectetur adipiscing elit sed. Do eiusmod tempor incididunt ut labore et dolore magna aliqua ut enim ad minim. Veniam quis nostrud exercitation ullamco laboris. Nisi ut aliquip ex ea commodo consequat duis aute irure dolor in voluptate velit.</p>
+              </div>
+            </div>
+          </div>
+          <!-- block:end ART-02 -->
+        </div>
+      </section>
+
+      <!-- ART-03 -->
+      <section id="art-03" class="mb-5 card">
+        <div class="d-flex align-items-center gap-2 card-header">
+          <span class="badge text-bg-secondary">ART-03</span>
+          <small class="text-body-secondary">Heading classes</small>
+        </div>
+        <div class="card-body">
+          <!-- block:start ART-03 | name: Heading classes | src: ref/src/site/src/content/docs/content/typography.mdx:45-50 | ux: NN/g Legibility -->
+          <p class="h1">h1. Lorem ipsum</p>
+          <p class="h2">h2. Lorem ipsum</p>
+          <p class="h3">h3. Lorem ipsum</p>
+          <p class="h4">h4. Lorem ipsum</p>
+          <p class="h5">h5. Lorem ipsum</p>
+          <p class="h6">h6. Lorem ipsum</p>
+          <!-- block:end ART-03 -->
+        </div>
+      </section>
+
+      <!-- ART-04 -->
+      <section id="art-04" class="mb-5 card">
+        <div class="d-flex align-items-center gap-2 card-header">
+          <span class="badge text-bg-secondary">ART-04</span>
+          <small class="text-body-secondary">Customizing headings</small>
+        </div>
+        <div class="card-body">
+          <!-- block:start ART-04 | name: Customizing headings | src: ref/src/site/src/content/docs/content/typography.mdx:56-59 | ux: NN/g Legibility -->
+          <h3>
+            Lorem ipsum dolor
+            <small class="text-body-secondary">Sit amet consectetur adipiscing</small>
+          </h3>
+          <!-- block:end ART-04 -->
+        </div>
+      </section>
+
+      <!-- ART-05 -->
+      <section id="art-05" class="mb-5 card">
+        <div class="d-flex align-items-center gap-2 card-header">
+          <span class="badge text-bg-secondary">ART-05</span>
+          <small class="text-body-secondary">Display headings</small>
+        </div>
+        <div class="card-body">
+          <!-- block:start ART-05 | name: Display headings | src: ref/src/site/src/content/docs/content/typography.mdx:66-71 | ux: NN/g Legibility -->
+          <div class="display-1 pb-3 mb-3 border-bottom">Display 1</div>
+          <div class="display-2 pb-3 mb-3 border-bottom">Display 2</div>
+          <div class="display-3 pb-3 mb-3 border-bottom">Display 3</div>
+          <div class="display-4 pb-3 mb-3 border-bottom">Display 4</div>
+          <div class="display-5 pb-3 mb-3 border-bottom">Display 5</div>
+          <div class="display-6">Display 6</div>
+          <!-- block:end ART-05 -->
+        </div>
+      </section>
+
+      <!-- ART-06 -->
+      <section id="art-06" class="mb-5 card">
+        <div class="d-flex align-items-center gap-2 card-header">
+          <span class="badge text-bg-secondary">ART-06</span>
+          <small class="text-body-secondary">Lead</small>
+        </div>
+        <div class="card-body">
+          <!-- block:start ART-06 | name: Lead | src: ref/src/site/src/content/docs/content/typography.mdx:93-95 | ux: NN/g Legibility -->
+          <p class="lead">
+            Lorem ipsum dolor sit amet consectetur. Adipiscing elit sed do eiusmod.
+          </p>
+          <!-- block:end ART-06 -->
+        </div>
+      </section>
+
+      <!-- ART-07 -->
+      <section id="art-07" class="mb-5 card">
+        <div class="d-flex align-items-center gap-2 card-header">
+          <span class="badge text-bg-secondary">ART-07</span>
+          <small class="text-body-secondary">Inline text elements</small>
+        </div>
+        <div class="card-body">
+          <!-- block:start ART-07 | name: Inline text elements | src: ref/src/site/src/content/docs/content/typography.mdx:101-108 | ux: NN/g Legibility -->
+          <p>Lorem ipsum dolor sit amet consectetur adipiscing <mark>elit</mark> sed.</p>
+          <p><del>Lorem ipsum dolor sit amet consectetur adipiscing elit sed do eiusmod tempor.</del></p>
+          <p><s>Incididunt ut labore et dolore magna aliqua ut enim ad minim veniam quis.</s></p>
+          <p><ins>Quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat duis aute irure.</ins></p>
+          <p><u>Irure dolor in reprehenderit in voluptate velit esse.</u></p>
+          <p><small>Cillum dolore eu fugiat nulla pariatur excepteur sint occaecat cupidatat non proident.</small></p>
+          <p><strong>Sunt in culpa qui officia deserunt.</strong></p>
+          <p><em>Mollit anim id est laborum sed.</em></p>
+          <!-- block:end ART-07 -->
+        </div>
+      </section>
+
+      <!-- ART-08 -->
+      <section id="art-08" class="mb-5 card">
+        <div class="d-flex align-items-center gap-2 card-header">
+          <span class="badge text-bg-secondary">ART-08</span>
+          <small class="text-body-secondary">Abbreviations</small>
+        </div>
+        <div class="card-body">
+          <!-- block:start ART-08 | name: Abbreviations | src: ref/src/site/src/content/docs/content/typography.mdx:136-137 | ux: NN/g Legibility -->
+          <p><abbr title="ipsum">ips</abbr></p>
+          <p><abbr title="Lorem ipsum dolor" class="initialism">LID</abbr></p>
+          <!-- block:end ART-08 -->
+        </div>
+      </section>
+
+      <!-- ART-09 -->
+      <section id="art-09" class="mb-5 card">
+        <div class="d-flex align-items-center gap-2 card-header">
+          <span class="badge text-bg-secondary">ART-09</span>
+          <small class="text-body-secondary">Blockquote</small>
+        </div>
+        <div class="card-body">
+          <!-- block:start ART-09 | name: Blockquote | src: ref/src/site/src/content/docs/content/typography.mdx:143-145 | ux: NN/g Legibility -->
+          <blockquote class="blockquote">
+            <p>Lorem ipsum dolor sit amet consectetur adipiscing elit.</p>
+          </blockquote>
+          <!-- block:end ART-09 -->
+        </div>
+      </section>
+
+      <!-- ART-10 -->
+      <section id="art-10" class="mb-5 card">
+        <div class="d-flex align-items-center gap-2 card-header">
+          <span class="badge text-bg-secondary">ART-10</span>
+          <small class="text-body-secondary">Blockquote naming a source</small>
+        </div>
+        <div class="card-body">
+          <!-- block:start ART-10 | name: Blockquote naming a source | src: ref/src/site/src/content/docs/content/typography.mdx:151-158 | ux: NN/g Legibility -->
+          <figure>
+            <blockquote class="blockquote">
+              <p>Lorem ipsum dolor sit amet consectetur adipiscing elit.</p>
+            </blockquote>
+            <figcaption class="blockquote-footer">
+              Sed do eiusmod <cite title="Tempor incididunt">Tempor incididunt</cite>
+            </figcaption>
+          </figure>
+          <!-- block:end ART-10 -->
+        </div>
+      </section>
+
+      <!-- ART-11 -->
+      <section id="art-11" class="mb-5 card">
+        <div class="d-flex align-items-center gap-2 card-header">
+          <span class="badge text-bg-secondary">ART-11</span>
+          <small class="text-body-secondary">Blockquote centered</small>
+        </div>
+        <div class="card-body">
+          <!-- block:start ART-11 | name: Blockquote centered | src: ref/src/site/src/content/docs/content/typography.mdx:164-171 | ux: NN/g Legibility -->
+          <figure class="text-center">
+            <blockquote class="blockquote">
+              <p>Lorem ipsum dolor sit amet consectetur adipiscing elit.</p>
+            </blockquote>
+            <figcaption class="blockquote-footer">
+              Sed do eiusmod <cite title="Tempor incididunt">Tempor incididunt</cite>
+            </figcaption>
+          </figure>
+          <!-- block:end ART-11 -->
+        </div>
+      </section>
+
+      <!-- ART-12 -->
+      <section id="art-12" class="mb-5 card">
+        <div class="d-flex align-items-center gap-2 card-header">
+          <span class="badge text-bg-secondary">ART-12</span>
+          <small class="text-body-secondary">Blockquote end-aligned</small>
+        </div>
+        <div class="card-body">
+          <!-- block:start ART-12 | name: Blockquote end-aligned | src: ref/src/site/src/content/docs/content/typography.mdx:173-180 | ux: NN/g Legibility -->
+          <figure class="text-end">
+            <blockquote class="blockquote">
+              <p>Lorem ipsum dolor sit amet consectetur adipiscing elit.</p>
+            </blockquote>
+            <figcaption class="blockquote-footer">
+              Sed do eiusmod <cite title="Tempor incididunt">Tempor incididunt</cite>
+            </figcaption>
+          </figure>
+          <!-- block:end ART-12 -->
+        </div>
+      </section>
+
+      <!-- ART-13 -->
+      <section id="art-13" class="mb-5 card">
+        <div class="d-flex align-items-center gap-2 card-header">
+          <span class="badge text-bg-secondary">ART-13</span>
+          <small class="text-body-secondary">List unstyled</small>
+        </div>
+        <div class="card-body">
+          <!-- block:start ART-13 | name: List unstyled | src: ref/src/site/src/content/docs/content/typography.mdx:188-201 | ux: NN/g Legibility -->
+          <ul class="list-unstyled">
+            <li>Lorem ipsum dolor sit.</li>
+            <li>Amet consectetur adipiscing elit.</li>
+            <li>Sed do eiusmod tempor incididunt.</li>
+            <li>Ut labore et dolore magna aliqua ut enim ad.</li>
+            <li>Minim veniam:
+              <ul>
+                <li>nisi ut aliquip ex ea</li>
+                <li>commodo consequat duis aute irure</li>
+                <li>dolor in reprehenderit in voluptate</li>
+              </ul>
+            </li>
+            <li>Velit esse cillum dolore eu fugiat nulla pariatur excepteur.</li>
+          </ul>
+          <!-- block:end ART-13 -->
+        </div>
+      </section>
+
+      <!-- ART-14 -->
+      <section id="art-14" class="mb-5 card">
+        <div class="d-flex align-items-center gap-2 card-header">
+          <span class="badge text-bg-secondary">ART-14</span>
+          <small class="text-body-secondary">List inline</small>
+        </div>
+        <div class="card-body">
+          <!-- block:start ART-14 | name: List inline | src: ref/src/site/src/content/docs/content/typography.mdx:207-211 | ux: NN/g Legibility -->
+          <ul class="list-inline">
+            <li class="list-inline-item">Lorem ipsum dolor sit amet.</li>
+            <li class="list-inline-item">Consectetur adipiscing elit.</li>
+            <li class="list-inline-item">Sed do eiusmod tempor.</li>
+          </ul>
+          <!-- block:end ART-14 -->
+        </div>
+      </section>
+
+      <!-- ART-15 -->
+      <section id="art-15" class="mb-5 card">
+        <div class="d-flex align-items-center gap-2 card-header">
+          <span class="badge text-bg-secondary">ART-15</span>
+          <small class="text-body-secondary">Description list</small>
+        </div>
+        <div class="card-body">
+          <!-- block:start ART-15 | name: Description list | src: ref/src/site/src/content/docs/content/typography.mdx:217-240 | ux: NN/g Legibility -->
+          <dl class="row">
+            <dt class="col-sm-3">Lorem ipsum</dt>
+            <dd class="col-sm-9">Dolor sit amet consectetur adipiscing elit sed do.</dd>
+
+            <dt class="col-sm-3">Eiusmod</dt>
+            <dd class="col-sm-9">
+              <p>Tempor incididunt ut labore.</p>
+              <p>Et dolore magna aliqua ut enim.</p>
+            </dd>
+
+            <dt class="col-sm-3">Minim veniam</dt>
+            <dd class="col-sm-9">Quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea.</dd>
+
+            <dt class="col-sm-3 text-truncate">Commodo consequat duis aute</dt>
+            <dd class="col-sm-9">Irure dolor in reprehenderit in voluptate velit esse. Cillum dolore eu fugiat nulla pariatur.</dd>
+
+            <dt class="col-sm-3">Excepteur</dt>
+            <dd class="col-sm-9">
+              <dl class="row">
+                <dt class="col-sm-4">Sint occaecat cupidatat</dt>
+                <dd class="col-sm-8">Non proident sunt in culpa qui. Officia deserunt mollit anim id est laborum sed do eiusmod.</dd>
+              </dl>
+            </dd>
+          </dl>
+          <!-- block:end ART-15 -->
+        </div>
+      </section>
+    </main>
+
+    <div id="slot-footer"></div>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+    <script src="js/site.js"></script>
+  </body>
+</html>

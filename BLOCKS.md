@@ -111,3 +111,18 @@
 | HOME-13 | Placeholder jumbotron | index.html | ref/examples/jumbotrons/index.html:253-276 | Bootstrap example; NN/g (hero images) | jumbotrons.css, jumbotrons-inline.css | Second h1 on page (official tag kept); needs page sprite |
 | HOME-14 | Full-width jumbotron | index.html | ref/examples/jumbotrons/index.html:278-290 | Bootstrap example; NN/g (hero images) | — | Second h1 on page (official tag kept); not full-bleed inside gallery card; color-contrast: <code> #D63384 on .bg-body-tertiary #F8F9FA, about 4.3:1, below 4.5:1 (official markup, Lighthouse color-contrast) |
 | HOME-15 | Basic jumbotron | index.html | ref/examples/jumbotrons/index.html:292-300 | Bootstrap example; NN/g (hero images) | — | Second h1 on page (official tag kept); color-contrast: <code> #D63384 on .bg-body-tertiary #F8F9FA, about 4.3:1, below 4.5:1 (official markup, Lighthouse color-contrast) |
+| ART-01 | Breadcrumb 2 levels | article.html | ref/src/site/src/content/docs/components/breadcrumb.mdx:17-22 | NN/g Navigation | none | — |
+| ART-02 | Scrollspy list group | article.html | ref/src/site/src/content/docs/components/scrollspy.mdx:218-239 | NN/g Navigation | none | Content box has no fixed height without .scrollspy-example (docs SCSS / cheatsheet.css), so it does not scroll and Scrollspy does not set .active; give the container a fixed height when reusing the block; starts at h4 (4 x h4, no preceding h2/h3) (Lighthouse heading-order) |
+| ART-03 | Heading classes | article.html | ref/src/site/src/content/docs/content/typography.mdx:45-50 | NN/g Legibility | none | — |
+| ART-04 | Customizing headings | article.html | ref/src/site/src/content/docs/content/typography.mdx:56-59 | NN/g Legibility | none | Starts at h3 (no preceding h2; official tag kept) |
+| ART-05 | Display headings | article.html | ref/src/site/src/content/docs/content/typography.mdx:66-71 | NN/g Legibility | none | — |
+| ART-06 | Lead | article.html | ref/src/site/src/content/docs/content/typography.mdx:93-95 | NN/g Legibility | none | — |
+| ART-07 | Inline text elements | article.html | ref/src/site/src/content/docs/content/typography.mdx:101-108 | NN/g Legibility | none | — |
+| ART-08 | Abbreviations | article.html | ref/src/site/src/content/docs/content/typography.mdx:136-137 | NN/g Legibility | none | — |
+| ART-09 | Blockquote | article.html | ref/src/site/src/content/docs/content/typography.mdx:143-145 | NN/g Legibility | none | — |
+| ART-10 | Blockquote naming a source | article.html | ref/src/site/src/content/docs/content/typography.mdx:151-158 | NN/g Legibility | none | — |
+| ART-11 | Blockquote centered | article.html | ref/src/site/src/content/docs/content/typography.mdx:164-171 | NN/g Legibility | none | — |
+| ART-12 | Blockquote end-aligned | article.html | ref/src/site/src/content/docs/content/typography.mdx:173-180 | NN/g Legibility | none | — |
+| ART-13 | List unstyled | article.html | ref/src/site/src/content/docs/content/typography.mdx:188-201 | NN/g Legibility | none | — |
+| ART-14 | List inline | article.html | ref/src/site/src/content/docs/content/typography.mdx:207-211 | NN/g Legibility | none | — |
+| ART-15 | Description list | article.html | ref/src/site/src/content/docs/content/typography.mdx:217-240 | NN/g Legibility | none | — |
