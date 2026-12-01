@@ -1,0 +1,514 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Blog — Bootstrap Showcase</title>
+    <link id="css-default" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <link href="../css/examples/blog.css" rel="stylesheet">
+    <link href="../css/examples/blog-inline.css" rel="stylesheet">
+  </head>
+  <body>
+    <!-- block:start LAYOUT-05 | name: Blog | src: ref/examples/blog/index.html | ux: Bootstrap example; NN/g (layout, visual hierarchy) -->
+    <svg xmlns="http://www.w3.org/2000/svg" class="d-none">
+      <symbol
+        id="aperture"
+        fill="none"
+        stroke="currentColor"
+        stroke-linecap="round"
+        stroke-linejoin="round"
+        stroke-width="2"
+        viewBox="0 0 24 24"
+      >
+        <circle cx="12" cy="12" r="10"></circle>
+        <path
+          d="M14.31 8l5.74 9.94M9.69 8h11.48M7.38 12l5.74-9.94M9.69 16L3.95 6.06M14.31 16H2.83m13.79-4l-5.74 9.94"
+        ></path>
+      </symbol>
+      <symbol id="cart" viewBox="0 0 16 16">
+        <path
+          d="M0 1.5A.5.5 0 0 1 .5 1H2a.5.5 0 0 1 .485.379L2.89 3H14.5a.5.5 0 0 1 .49.598l-1 5a.5.5 0 0 1-.465.401l-9.397.472L4.415 11H13a.5.5 0 0 1 0 1H4a.5.5 0 0 1-.491-.408L2.01 3.607 1.61 2H.5a.5.5 0 0 1-.5-.5zM3.102 4l.84 4.479 9.144-.459L13.89 4H3.102zM5 12a2 2 0 1 0 0 4 2 2 0 0 0 0-4zm7 0a2 2 0 1 0 0 4 2 2 0 0 0 0-4zm-7 1a1 1 0 1 1 0 2 1 1 0 0 1 0-2zm7 0a1 1 0 1 1 0 2 1 1 0 0 1 0-2z"
+        ></path>
+      </symbol>
+      <symbol id="chevron-right" viewBox="0 0 16 16">
+        <path
+          fill-rule="evenodd"
+          d="M4.646 1.646a.5.5 0 0 1 .708 0l6 6a.5.5 0 0 1 0 .708l-6 6a.5.5 0 0 1-.708-.708L10.293 8 4.646 2.354a.5.5 0 0 1 0-.708z"
+        ></path>
+      </symbol>
+    </svg>
+    <div class="container">
+      <header class="border-bottom lh-1 py-3">
+        <div class="row flex-nowrap justify-content-between align-items-center">
+          <div class="col-4 pt-1">
+            <a class="link-secondary" href="#">Assinar</a>
+          </div>
+          <div class="col-4 text-center">
+            <a
+              class="blog-header-logo text-body-emphasis text-decoration-none"
+              href="../layouts.html"
+              >Lorem ipsum</a
+            >
+          </div>
+          <div class="col-4 d-flex justify-content-end align-items-center">
+            <a class="link-secondary" href="#" aria-label="Pesquisar">
+              <svg
+                xmlns="http://www.w3.org/2000/svg"
+                width="20"
+                height="20"
+                fill="none"
+                stroke="currentColor"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                stroke-width="2"
+                class="mx-3"
+                role="img"
+                viewBox="0 0 24 24"
+              >
+                <title>Pesquisar</title>
+                <circle cx="10.5" cy="10.5" r="7.5"></circle>
+                <path d="M21 21l-5.2-5.2"></path>
+              </svg>
+            </a>
+            <a class="btn btn-sm btn-outline-secondary" href="#">Cadastrar</a>
+          </div>
+        </div>
+      </header>
+      <div class="nav-scroller py-1 mb-3 border-bottom">
+        <nav class="nav nav-underline justify-content-between">
+          <a class="nav-item nav-link link-body-emphasis active" href="../index.html"
+            >Início</a
+          >
+          <a class="nav-item nav-link link-body-emphasis" href="../layouts.html">Layouts</a>
+          <a class="nav-item nav-link link-body-emphasis" href="../cards.html"
+            >Cards</a
+          >
+          <a class="nav-item nav-link link-body-emphasis" href="../components.html">Componentes</a>
+          <a class="nav-item nav-link link-body-emphasis" href="../contact.html">Contato</a>
+          <a class="nav-item nav-link link-body-emphasis" href="../index.html">Início</a>
+          <a class="nav-item nav-link link-body-emphasis" href="../layouts.html">Layouts</a>
+          <a class="nav-item nav-link link-body-emphasis" href="../cards.html">Cards</a>
+          <a class="nav-item nav-link link-body-emphasis" href="../components.html">Componentes</a>
+          <a class="nav-item nav-link link-body-emphasis" href="../contact.html">Contato</a>
+          <a class="nav-item nav-link link-body-emphasis" href="../index.html">Início</a>
+        </nav>
+      </div>
+    </div>
+    <main class="container">
+      <div class="p-4 p-md-5 mb-4 rounded text-body-emphasis bg-body-secondary">
+        <div class="col-lg-6 px-0">
+          <h1 class="display-4 fst-italic">
+            Lorem ipsum dolor sit amet consectetur adipiscing
+          </h1>
+          <p class="lead my-3">
+            Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua, ut enim ad
+          </p>
+          <p class="lead mb-0">
+            <a href="#" class="text-body-emphasis fw-bold"
+              >Continuar lendo...</a
+            >
+          </p>
+        </div>
+      </div>
+      <div class="row mb-2">
+        <div class="col-md-6">
+          <div
+            class="row g-0 border rounded overflow-hidden flex-md-row mb-4 shadow-sm h-md-250 position-relative"
+          >
+            <div class="col p-4 d-flex flex-column position-static">
+              <strong class="d-inline-block mb-2 text-primary-emphasis"
+                >Lorem</strong
+              >
+              <h3 class="mb-0">Lorem ipsum</h3>
+              <div class="mb-1 text-body-secondary">12 nov</div>
+              <p class="card-text mb-auto">
+                Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et
+              </p>
+              <a
+                href="#"
+                class="icon-link gap-1 icon-link-hover stretched-link"
+              >
+                Continuar lendo
+                <svg class="bi" aria-hidden="true">
+                  <use xlink:href="#chevron-right"></use>
+                </svg>
+              </a>
+            </div>
+            <div class="col-auto d-none d-lg-block">
+              <svg
+                aria-label="Espaço reservado: Miniatura"
+                class="bd-placeholder-img"
+                height="250"
+                preserveAspectRatio="xMidYMid slice"
+                role="img"
+                width="200"
+                xmlns="http://www.w3.org/2000/svg"
+              >
+                <title>Espaço reservado</title>
+                <rect width="100%" height="100%" fill="#55595c"></rect>
+                <text x="50%" y="50%" fill="#eceeef" dy=".3em">Miniatura</text>
+              </svg>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-6">
+          <div
+            class="row g-0 border rounded overflow-hidden flex-md-row mb-4 shadow-sm h-md-250 position-relative"
+          >
+            <div class="col p-4 d-flex flex-column position-static">
+              <strong class="d-inline-block mb-2 text-success-emphasis"
+                >Ipsum</strong
+              >
+              <h3 class="mb-0">Dolor sit</h3>
+              <div class="mb-1 text-body-secondary">11 nov</div>
+              <p class="mb-auto">
+                Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et
+              </p>
+              <a
+                href="#"
+                class="icon-link gap-1 icon-link-hover stretched-link"
+              >
+                Continuar lendo
+                <svg class="bi" aria-hidden="true">
+                  <use xlink:href="#chevron-right"></use>
+                </svg>
+              </a>
+            </div>
+            <div class="col-auto d-none d-lg-block">
+              <svg
+                aria-label="Espaço reservado: Miniatura"
+                class="bd-placeholder-img"
+                height="250"
+                preserveAspectRatio="xMidYMid slice"
+                role="img"
+                width="200"
+                xmlns="http://www.w3.org/2000/svg"
+              >
+                <title>Espaço reservado</title>
+                <rect width="100%" height="100%" fill="#55595c"></rect>
+                <text x="50%" y="50%" fill="#eceeef" dy=".3em">Miniatura</text>
+              </svg>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="row g-5">
+        <div class="col-md-8">
+          <h3 class="pb-4 mb-4 fst-italic border-bottom">Lorem ipsum dolor</h3>
+          <article class="blog-post">
+            <h2 class="display-5 link-body-emphasis mb-1">Lorem ipsum dolor</h2>
+            <p class="blog-post-meta">
+              1 de janeiro de 2021 por <a href="#">Lorem</a>
+            </p>
+            <p>
+              Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua, ut enim ad minim veniam quis nostrud exercitation ullamco laboris
+            </p>
+            <hr />
+            <p>
+              Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua, ut enim ad minim veniam quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu
+            </p>
+            <h2>Lorem</h2>
+            <p>Lorem ipsum dolor sit amet consectetur adipiscing elit:</p>
+            <blockquote class="blockquote">
+              <p>Lorem ipsum dolor sit.</p>
+            </blockquote>
+            <p>
+              Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua, ut enim ad minim veniam quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu
+            </p>
+            <h3>Lorem ipsum</h3>
+            <p>
+              Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua, ut enim ad minim veniam quis nostrud exercitation:
+            </p>
+            <ul>
+              <li>Lorem ipsum dolor</li>
+              <li>Sit amet consectetur adipiscing elit sed do eiusmod</li>
+              <li>Tempor incididunt ut labore et dolore magna</li>
+            </ul>
+            <p>Lorem ipsum dolor sit amet consectetur adipiscing elit sed do:</p>
+            <ol>
+              <li>Lorem ipsum dolor</li>
+              <li>Sit amet consectetur adipiscing elit sed do eiusmod</li>
+              <li>Tempor incididunt ut labore et dolore magna</li>
+            </ol>
+            <p>Lorem ipsum dolor sit amet consectetur adipiscing elit sed do:</p>
+            <dl>
+              <dt>Lorem ipsum dolor sit</dt>
+              <dd>
+                Lorem ipsum dolor sit amet consectetur adipiscing elit sed do eiusmod tempor incididunt
+              </dd>
+              <dt>Lorem ipsum dolor</dt>
+              <dd>Sit amet consectetur adipiscing elit sed do eiusmod</dd>
+              <dt>Lorem ipsum</dt>
+              <dd>
+                Tempor incididunt ut labore et dolore magna aliqua ut enim ad
+              </dd>
+            </dl>
+            <h2>Lorem ipsum dolor</h2>
+            <p>
+              Lorem ipsum dolor sit amet consectetur adipiscing elit sed do eiusmod tempor incididunt ut labore et dolore magna aliqua ut enim ad minim veniam quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat, <a href="https://developer.mozilla.org/en-US/docs/Web/HTML/Element">lorem ipsum dolor</a>.
+            </p>
+            <ul>
+              <li>
+                <strong>Lorem ipsum dolor</strong>, amet <code class="language-plaintext highlighter-rouge"
+                  >&lt;strong&gt;</code
+                >.
+              </li>
+              <li>
+                <em>Lorem ipsum dolor</em>, amet <code class="language-plaintext highlighter-rouge"
+                  >&lt;em&gt;</code
+                >.
+              </li>
+              <li>
+                Lorem ipsum dolor sit, <abbr title="HyperText Markup Language">HTML</abbr> amet consectetur <code class="language-plaintext highlighter-rouge"
+                  >&lt;abbr&gt;</code
+                >, adipiscing elit <code class="language-plaintext highlighter-rouge">title</code>
+                sed do eiusmod.
+              </li>
+              <li>
+                Lorem ipsum, like <cite>— Lorem Ipsum</cite>, dolor sit amet <code class="language-plaintext highlighter-rouge"
+                  >&lt;cite&gt;</code
+                >.
+              </li>
+              <li>
+                <del>Lorem</del> ipsum dolor sit amet <code class="language-plaintext highlighter-rouge"
+                  >&lt;del&gt;</code
+                >
+                and <ins>dolor</ins> sit amet consectetur <code class="language-plaintext highlighter-rouge"
+                  >&lt;ins&gt;</code
+                >.
+              </li>
+              <li>
+                Lorem <sup>ipsum</sup> dolor sit <code class="language-plaintext highlighter-rouge"
+                  >&lt;sup&gt;</code
+                >
+                and amet <sub>consectetur</sub> adipiscing <code class="language-plaintext highlighter-rouge"
+                  >&lt;sub&gt;</code
+                >.
+              </li>
+            </ul>
+            <p>
+              Lorem ipsum dolor sit amet consectetur adipiscing elit sed do eiusmod tempor incididunt ut labore
+            </p>
+            <h2>Lorem</h2>
+            <p>
+              Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua, ut enim ad minim veniam quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu
+            </p>
+            <h3>Lorem</h3>
+            <p>
+              Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua, ut enim ad minim veniam quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu
+            </p>
+            <pre><code>Example code block</code></pre>
+            <p>
+              Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua, ut enim ad minim veniam quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu
+            </p>
+          </article>
+          <article class="blog-post">
+            <h2 class="display-5 link-body-emphasis mb-1">Lorem ipsum dolor</h2>
+            <p class="blog-post-meta">
+              23 de dezembro de 2020 por <a href="#">Lorem</a>
+            </p>
+            <p>
+              Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua, ut enim ad minim veniam quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu
+            </p>
+            <blockquote>
+              <p>
+                Lorem ipsum dolor sit amet consectetur adipiscing elit <strong>sed do</strong> eiusmod tempor incididunt ut
+              </p>
+            </blockquote>
+            <p>
+              Lorem ipsum dolor sit, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua, ut enim ad minim veniam quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu
+            </p>
+            <h3>Lorem ipsum</h3>
+            <p>Lorem ipsum dolor sit amet consectetur adipiscing elit sed do:</p>
+            <table class="table">
+              <thead>
+                <tr>
+                  <th>Lorem</th>
+                  <th>Ipsum</th>
+                  <th>Dolor</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td>Lorem</td>
+                  <td>10</td>
+                  <td>11</td>
+                </tr>
+                <tr>
+                  <td>Ipsum</td>
+                  <td>4</td>
+                  <td>3</td>
+                </tr>
+                <tr>
+                  <td>Dolor</td>
+                  <td>7</td>
+                  <td>9</td>
+                </tr>
+              </tbody>
+              <tfoot>
+                <tr>
+                  <td>Sit</td>
+                  <td>21</td>
+                  <td>23</td>
+                </tr>
+              </tfoot>
+            </table>
+            <p>
+              Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua, ut enim ad minim veniam quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu
+            </p>
+          </article>
+          <article class="blog-post">
+            <h2 class="display-5 link-body-emphasis mb-1">Lorem ipsum</h2>
+            <p class="blog-post-meta">
+              14 de dezembro de 2020 por <a href="#">Lorem</a>
+            </p>
+            <p>
+              Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua, ut enim ad minim veniam quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu
+            </p>
+            <ul>
+              <li>Lorem ipsum dolor</li>
+              <li>Sit amet consectetur adipiscing elit sed do eiusmod</li>
+              <li>Tempor incididunt ut labore et dolore magna</li>
+            </ul>
+            <p>
+              Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua, ut enim ad minim veniam quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu
+            </p>
+          </article>
+          <nav class="blog-pagination" aria-label="Paginação">
+            <a class="btn btn-outline-primary rounded-pill" href="#">Anteriores</a>
+            <a
+              class="btn btn-outline-secondary rounded-pill disabled"
+              aria-disabled="true"
+              >Próximas</a
+            >
+          </nav>
+        </div>
+        <div class="col-md-4">
+          <div class="position-sticky" style="top: 2rem">
+            <div class="p-4 mb-3 bg-body-tertiary rounded">
+              <h4 class="fst-italic">Sobre</h4>
+              <p class="mb-0">
+                Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua ut enim ad minim
+              </p>
+            </div>
+            <div>
+              <h4 class="fst-italic">Posts recentes</h4>
+              <ul class="list-unstyled">
+                <li>
+                  <a
+                    class="d-flex flex-column flex-lg-row gap-3 align-items-start align-items-lg-center py-3 link-body-emphasis text-decoration-none border-top"
+                    href="#"
+                  >
+                    <svg
+                      aria-hidden="true"
+                      class="bd-placeholder-img"
+                      height="96"
+                      preserveAspectRatio="xMidYMid slice"
+                      width="100%"
+                      xmlns="http://www.w3.org/2000/svg"
+                    >
+                      <rect width="100%" height="100%" fill="#777"></rect>
+                    </svg>
+                    <div class="col-lg-8">
+                      <h6 class="mb-0">Lorem ipsum dolor sit</h6>
+                      <small class="text-body-secondary"
+                        >15 de janeiro de 2024</small
+                      >
+                    </div>
+                  </a>
+                </li>
+                <li>
+                  <a
+                    class="d-flex flex-column flex-lg-row gap-3 align-items-start align-items-lg-center py-3 link-body-emphasis text-decoration-none border-top"
+                    href="#"
+                  >
+                    <svg
+                      aria-hidden="true"
+                      class="bd-placeholder-img"
+                      height="96"
+                      preserveAspectRatio="xMidYMid slice"
+                      width="100%"
+                      xmlns="http://www.w3.org/2000/svg"
+                    >
+                      <rect width="100%" height="100%" fill="#777"></rect>
+                    </svg>
+                    <div class="col-lg-8">
+                      <h6 class="mb-0">Lorem ipsum dolor sit amet consectetur</h6>
+                      <small class="text-body-secondary"
+                        >14 de janeiro de 2024</small
+                      >
+                    </div>
+                  </a>
+                </li>
+                <li>
+                  <a
+                    class="d-flex flex-column flex-lg-row gap-3 align-items-start align-items-lg-center py-3 link-body-emphasis text-decoration-none border-top"
+                    href="#"
+                  >
+                    <svg
+                      aria-hidden="true"
+                      class="bd-placeholder-img"
+                      height="96"
+                      preserveAspectRatio="xMidYMid slice"
+                      width="100%"
+                      xmlns="http://www.w3.org/2000/svg"
+                    >
+                      <rect width="100%" height="100%" fill="#777"></rect>
+                    </svg>
+                    <div class="col-lg-8">
+                      <h6 class="mb-0">
+                        Lorem ipsum dolor sit amet consectetur adipiscing elit sed
+                      </h6>
+                      <small class="text-body-secondary"
+                        >13 de janeiro de 2024</small
+                      >
+                    </div>
+                  </a>
+                </li>
+              </ul>
+            </div>
+            <div class="p-4">
+              <h4 class="fst-italic">Arquivo</h4>
+              <ol class="list-unstyled mb-0">
+                <li><a href="#">março de 2021</a></li>
+                <li><a href="#">fevereiro de 2021</a></li>
+                <li><a href="#">janeiro de 2021</a></li>
+                <li><a href="#">dezembro de 2020</a></li>
+                <li><a href="#">novembro de 2020</a></li>
+                <li><a href="#">outubro de 2020</a></li>
+                <li><a href="#">setembro de 2020</a></li>
+                <li><a href="#">agosto de 2020</a></li>
+                <li><a href="#">julho de 2020</a></li>
+                <li><a href="#">junho de 2020</a></li>
+                <li><a href="#">maio de 2020</a></li>
+                <li><a href="#">abril de 2020</a></li>
+              </ol>
+            </div>
+            <div class="p-4">
+              <h4 class="fst-italic">Outros locais</h4>
+              <ol class="list-unstyled">
+                <li><a href="#">GitHub</a></li>
+                <li><a href="#">Redes sociais</a></li>
+                <li><a href="#">Facebook</a></li>
+              </ol>
+            </div>
+          </div>
+        </div>
+      </div>
+    </main>
+    <footer class="py-5 text-center text-body-secondary bg-body-tertiary">
+      <p>
+        Lorem ipsum dolor sit
+        <a href="https://getbootstrap.com/">Bootstrap</a> por
+        <a href="https://x.com/mdo">@mdo</a>.
+      </p>
+      <p class="mb-0"><a href="#">Voltar ao topo</a></p>
+    </footer>
+    <!-- block:end LAYOUT-05 -->
+    <script
+      src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+      integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
+      crossorigin="anonymous"
+    ></script>
+  </body>
+</html>

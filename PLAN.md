@@ -35,7 +35,7 @@ Closed inventory. Anything not listed here is out of scope (see `CLAUDE.md`).
 ### navigation.html — Navegação
 - [x] Navbars: every static/sticky variant from Example `navbars` and `navbars-offcanvas` → `partials/top/nav-XX.html`, with "Usar no site".
 - [x] Links to fixed navbar layouts (`layouts/navbar-fixed.html`, `layouts/navbar-bottom.html`, `layouts/navbar-static.html`).
-- [ ] Link to full-page layout `layouts/sidebars.html`.
+- [x] Link to full-page layout `layouts/sidebars.html`.
 - [x] Navs & tabs (Docs): base nav, horizontal alignment, vertical, tabs, pills, underline, fill and justify, with dropdowns, tab panes (JS).
 - NAVX-01..63 are inline in navigation.html, wrapper without card-footer and without the "Usar no site" button, because they are not header/footer slot candidates.
 - NAVX-29..31 and NAVX-36..39 are standalone .dropdown-menu blocks: their root gets d-block position-static (as in ref/examples/dropdowns) so they render outside the docs-only .bd-example wrapper.
@@ -53,7 +53,7 @@ Closed inventory. Anything not listed here is out of scope (see `CLAUDE.md`).
 - UX: NN/g (hero images, F/Z scanning patterns).
 
 ### article.html — Artigo
-- [ ] Link to full-page layout `layouts/blog.html` (Example `blog`: header, featured post, main + sidebar). The blog layout is built only in the layouts.html session, because `blog.css` sets the font of every heading on the page.
+- [x] Link to full-page layout `layouts/blog.html` (Example `blog`: header, featured post, main + sidebar). The blog layout is built only in the layouts.html session, because `blog.css` sets the font of every heading on the page.
 - [x] Scrollspy (Docs: list group variant).
 - [x] Typography (Docs): headings, display, lead, inline text elements, abbreviations, blockquotes (source, alignment), lists (unstyled, inline, description list).
 - [x] Images and figures (Docs): responsive, thumbnail, alignment, figure with caption.
@@ -62,8 +62,8 @@ Closed inventory. Anything not listed here is out of scope (see `CLAUDE.md`).
 - UX: Bringhurst (measure 45–75 characters), NN/g (scanning, legibility).
 
 ### layouts.html — Layouts
-- [ ] Gallery of full-page templates. Each template is a standalone file in `layouts/` (no slots), copied from its example: `album`, `pricing`, `product`, `cover`, `blog` (also linked from article.html), `dashboard`, `sign-in`, `checkout`, `sticky-footer`, `sticky-footer-navbar`, `carousel`, `navbar-static`, `navbar-fixed`, `navbar-bottom`. Each template is previewed on layouts.html in an `<iframe>` (`.ratio-16x9`, `loading="lazy"`) with a link "Abrir em página inteira". `dashboard` keeps its `<canvas>` without Chart.js (Known issue). `checkout` and `sidebars` load the validation and tooltip doc snippets from `js/docs-snippets.js`.
-- [ ] `layouts/sidebars.html`: sidebars example as a full page, `sidebars.css` byte-for-byte. The `[data-bs-theme="dark"]` selector goes to Known issues.
+- [x] Gallery of full-page templates. Each template is a standalone file in `layouts/` (no slots), copied from its example: `album`, `pricing`, `product`, `cover`, `blog` (also linked from article.html), `dashboard`, `sign-in`, `checkout`, `sticky-footer`, `sticky-footer-navbar`, `carousel`, `navbar-static`, `navbar-fixed`, `navbar-bottom`. Each template is previewed on layouts.html in an `<iframe>` (`.ratio-16x9`, `loading="lazy"`) with a link "Abrir em página inteira". `dashboard` keeps its `<canvas>` without Chart.js (Known issue). `checkout` and `sidebars` load the validation and tooltip doc snippets from `js/docs-snippets.js`.
+- [x] `layouts/sidebars.html`: sidebars example as a full page, `sidebars.css` byte-for-byte. The `[data-bs-theme="dark"]` selector goes to Known issues.
 - [ ] Grid compositions from Example `grid`: three columns (equal `col-md-4` and `row-cols-md-3`), 2/3 + 1/3, nesting. Removed: "sidebar" and "magazine grid" (no source in Example `grid`) and "single column" (the source section has no grid markup, only a note that none is needed).
 - UX: Müller-Brockmann (grid systems), NN/g (layout, visual hierarchy).
 

@@ -21,3 +21,7 @@
     }, false)
   })
 })()
+
+// source: ref/src/site/src/content/docs/components/tooltips.mdx:34-35
+const tooltipTriggerList = document.querySelectorAll('[data-bs-toggle="tooltip"]')
+const tooltipList = [...tooltipTriggerList].map(tooltipTriggerEl => new bootstrap.Tooltip(tooltipTriggerEl))
