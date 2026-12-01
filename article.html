@@ -53,6 +53,16 @@
           <li><a href="#art-28">ART-28 — Table borderless</a></li>
           <li><a href="#art-29">ART-29 — Table small</a></li>
           <li><a href="#art-30">ART-30 — Table group divider</a></li>
+          <li><a href="#art-31">ART-31 — Table vertical alignment</a></li>
+          <li><a href="#art-32">ART-32 — Table caption</a></li>
+          <li><a href="#art-33">ART-33 — Table caption top</a></li>
+          <li><a href="#art-34">ART-34 — Table responsive</a></li>
+          <li><a href="#art-35">ART-35 — Table responsive -sm</a></li>
+          <li><a href="#art-36">ART-36 — Table responsive -md</a></li>
+          <li><a href="#art-37">ART-37 — Table responsive -lg</a></li>
+          <li><a href="#art-38">ART-38 — Table responsive -xl</a></li>
+          <li><a href="#art-39">ART-39 — Table responsive -xxl</a></li>
+          <li><a href="#art-40">ART-40 — Pagination</a></li>
         </ul>
       </nav>
 
@@ -796,6 +806,544 @@
             </tbody>
           </table>
           <!-- block:end ART-30 -->
+        </div>
+      </section>
+      <!-- ART-31 -->
+      <section id="art-31" class="mb-5 card">
+        <div class="d-flex align-items-center gap-2 card-header">
+          <span class="badge text-bg-secondary">ART-31</span>
+          <small class="text-body-secondary">Table vertical alignment</small>
+        </div>
+        <div class="card-body">
+          <!-- block:start ART-31 | name: Table vertical alignment | src: ref/src/site/src/content/docs/content/tables.mdx:300-331 | ux: W3C WAI tutorials, Tables -->
+          <div class="table-responsive">
+            <table class="table align-middle">
+              <thead>
+                <tr>
+                  <th scope="col" class="w-25">Cabeçalho 1</th>
+                  <th scope="col" class="w-25">Cabeçalho 2</th>
+                  <th scope="col" class="w-25">Cabeçalho 3</th>
+                  <th scope="col" class="w-25">Cabeçalho 4</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td>Lorem ipsum dolor <code>vertical-align: middle;</code> sit amet elit</td>
+                  <td>Sed do eiusmod <code>vertical-align: middle;</code> tempor incididunt ut</td>
+                  <td>Labore et dolore magna <code>vertical-align: middle;</code> aliqua enim</td>
+                  <td>Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse.</td>
+                </tr>
+                <tr class="align-bottom">
+                  <td>Cras justo odio <code>vertical-align: bottom;</code> dapibus ac facilisis in</td>
+                  <td>Vivamus sagittis lacus vel augue <code>vertical-align: bottom;</code> laoreet ante</td>
+                  <td>Donec sed odio dui <code>vertical-align: bottom;</code> nulla vitae elit</td>
+                  <td>Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse.</td>
+                </tr>
+                <tr>
+                  <td>Lorem ipsum dolor <code>vertical-align: middle;</code> sit amet elit</td>
+                  <td>Sed do eiusmod <code>vertical-align: middle;</code> tempor incididunt ut</td>
+                  <td class="align-top">Donec sed odio dui nulla vitae elit</td>
+                  <td>Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse.</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+          <!-- block:end ART-31 -->
+        </div>
+      </section>
+
+      <!-- ART-32 -->
+      <section id="art-32" class="mb-5 card">
+        <div class="d-flex align-items-center gap-2 card-header">
+          <span class="badge text-bg-secondary">ART-32</span>
+          <small class="text-body-secondary">Table caption</small>
+        </div>
+        <div class="card-body">
+          <!-- block:start ART-32 | name: Table caption | src: ref/src/site/src/content/docs/content/tables.mdx:602-605 + ref/src/site/src/components/shortcodes/TableContent.md:1-29 | ux: W3C WAI tutorials, Tables -->
+          <table class="table">
+            <caption>Lista de usuários</caption>
+            <thead>
+              <tr>
+                <th scope="col">#</th>
+                <th scope="col">Nome</th>
+                <th scope="col">Sobrenome</th>
+                <th scope="col">Usuário</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <th scope="row">1</th>
+                <td>Nulla</td>
+                <td>Vitae</td>
+                <td>@nisi</td>
+              </tr>
+              <tr>
+                <th scope="row">2</th>
+                <td>Magna</td>
+                <td>Aliqua</td>
+                <td>@veniam</td>
+              </tr>
+              <tr>
+                <th scope="row">3</th>
+                <td>Enim</td>
+                <td>Minim</td>
+                <td>@quis</td>
+              </tr>
+            </tbody>
+          </table>
+          <!-- block:end ART-32 -->
+        </div>
+      </section>
+
+      <!-- ART-33 -->
+      <section id="art-33" class="mb-5 card">
+        <div class="d-flex align-items-center gap-2 card-header">
+          <span class="badge text-bg-secondary">ART-33</span>
+          <small class="text-body-secondary">Table caption top</small>
+        </div>
+        <div class="card-body">
+          <!-- block:start ART-33 | name: Table caption top | src: ref/src/site/src/content/docs/content/tables.mdx:622-652 | ux: W3C WAI tutorials, Tables -->
+          <table class="table caption-top">
+            <caption>Lista de usuários</caption>
+            <thead>
+              <tr>
+                <th scope="col">#</th>
+                <th scope="col">Nome</th>
+                <th scope="col">Sobrenome</th>
+                <th scope="col">Usuário</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <th scope="row">1</th>
+                <td>Duis</td>
+                <td>Irure</td>
+                <td>@aute</td>
+              </tr>
+              <tr>
+                <th scope="row">2</th>
+                <td>Velit</td>
+                <td>Esse</td>
+                <td>@cillum</td>
+              </tr>
+              <tr>
+                <th scope="row">3</th>
+                <td>Fugiat</td>
+                <td>Nulla</td>
+                <td>@pariatur</td>
+              </tr>
+            </tbody>
+          </table>
+          <!-- block:end ART-33 -->
+        </div>
+      </section>
+
+      <!-- ART-34 -->
+      <section id="art-34" class="mb-5 card">
+        <div class="d-flex align-items-center gap-2 card-header">
+          <span class="badge text-bg-secondary">ART-34</span>
+          <small class="text-body-secondary">Table responsive</small>
+        </div>
+        <div class="card-body">
+          <!-- block:start ART-34 | name: Table responsive | src: ref/src/site/src/content/docs/content/tables.mdx:669-724 | ux: W3C WAI tutorials, Tables -->
+          <div class="table-responsive">
+            <table class="table">
+              <thead>
+                <tr>
+                  <th scope="col">#</th>
+                  <th scope="col">Cabeçalho</th>
+                  <th scope="col">Cabeçalho</th>
+                  <th scope="col">Cabeçalho</th>
+                  <th scope="col">Cabeçalho</th>
+                  <th scope="col">Cabeçalho</th>
+                  <th scope="col">Cabeçalho</th>
+                  <th scope="col">Cabeçalho</th>
+                  <th scope="col">Cabeçalho</th>
+                  <th scope="col">Cabeçalho</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <th scope="row">1</th>
+                  <td>Célula</td>
+                  <td>Célula</td>
+                  <td>Célula</td>
+                  <td>Célula</td>
+                  <td>Célula</td>
+                  <td>Célula</td>
+                  <td>Célula</td>
+                  <td>Célula</td>
+                  <td>Célula</td>
+                </tr>
+                <tr>
+                  <th scope="row">2</th>
+                  <td>Célula</td>
+                  <td>Célula</td>
+                  <td>Célula</td>
+                  <td>Célula</td>
+                  <td>Célula</td>
+                  <td>Célula</td>
+                  <td>Célula</td>
+                  <td>Célula</td>
+                  <td>Célula</td>
+                </tr>
+                <tr>
+                  <th scope="row">3</th>
+                  <td>Célula</td>
+                  <td>Célula</td>
+                  <td>Célula</td>
+                  <td>Célula</td>
+                  <td>Célula</td>
+                  <td>Célula</td>
+                  <td>Célula</td>
+                  <td>Célula</td>
+                  <td>Célula</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+          <!-- block:end ART-34 -->
+        </div>
+      </section>
+
+      <!-- ART-35 -->
+      <section id="art-35" class="mb-5 card">
+        <div class="d-flex align-items-center gap-2 card-header">
+          <span class="badge text-bg-secondary">ART-35</span>
+          <small class="text-body-secondary">Table responsive -sm</small>
+        </div>
+        <div class="card-body">
+          <!-- block:start ART-35 | name: Table responsive -sm | src: ref/src/site/src/content/docs/content/tables.mdx:744-796 + ref/src/site/data/breakpoints.yml:7-11 | ux: W3C WAI tutorials, Tables -->
+          <div class="table-responsive-sm">
+            <table class="table">
+              <thead>
+                <tr>
+                  <th scope="col">#</th>
+                  <th scope="col">Cabeçalho</th>
+                  <th scope="col">Cabeçalho</th>
+                  <th scope="col">Cabeçalho</th>
+                  <th scope="col">Cabeçalho</th>
+                  <th scope="col">Cabeçalho</th>
+                  <th scope="col">Cabeçalho</th>
+                  <th scope="col">Cabeçalho</th>
+                  <th scope="col">Cabeçalho</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <th scope="row">1</th>
+                  <td>Célula</td>
+                  <td>Célula</td>
+                  <td>Célula</td>
+                  <td>Célula</td>
+                  <td>Célula</td>
+                  <td>Célula</td>
+                  <td>Célula</td>
+                  <td>Célula</td>
+                </tr>
+                <tr>
+                  <th scope="row">2</th>
+                  <td>Célula</td>
+                  <td>Célula</td>
+                  <td>Célula</td>
+                  <td>Célula</td>
+                  <td>Célula</td>
+                  <td>Célula</td>
+                  <td>Célula</td>
+                  <td>Célula</td>
+                </tr>
+                <tr>
+                  <th scope="row">3</th>
+                  <td>Célula</td>
+                  <td>Célula</td>
+                  <td>Célula</td>
+                  <td>Célula</td>
+                  <td>Célula</td>
+                  <td>Célula</td>
+                  <td>Célula</td>
+                  <td>Célula</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+          <!-- block:end ART-35 -->
+        </div>
+      </section>
+
+      <!-- ART-36 -->
+      <section id="art-36" class="mb-5 card">
+        <div class="d-flex align-items-center gap-2 card-header">
+          <span class="badge text-bg-secondary">ART-36</span>
+          <small class="text-body-secondary">Table responsive -md</small>
+        </div>
+        <div class="card-body">
+          <!-- block:start ART-36 | name: Table responsive -md | src: ref/src/site/src/content/docs/content/tables.mdx:744-796 + ref/src/site/data/breakpoints.yml:13-17 | ux: W3C WAI tutorials, Tables -->
+          <div class="table-responsive-md">
+            <table class="table">
+              <thead>
+                <tr>
+                  <th scope="col">#</th>
+                  <th scope="col">Cabeçalho</th>
+                  <th scope="col">Cabeçalho</th>
+                  <th scope="col">Cabeçalho</th>
+                  <th scope="col">Cabeçalho</th>
+                  <th scope="col">Cabeçalho</th>
+                  <th scope="col">Cabeçalho</th>
+                  <th scope="col">Cabeçalho</th>
+                  <th scope="col">Cabeçalho</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <th scope="row">1</th>
+                  <td>Célula</td>
+                  <td>Célula</td>
+                  <td>Célula</td>
+                  <td>Célula</td>
+                  <td>Célula</td>
+                  <td>Célula</td>
+                  <td>Célula</td>
+                  <td>Célula</td>
+                </tr>
+                <tr>
+                  <th scope="row">2</th>
+                  <td>Célula</td>
+                  <td>Célula</td>
+                  <td>Célula</td>
+                  <td>Célula</td>
+                  <td>Célula</td>
+                  <td>Célula</td>
+                  <td>Célula</td>
+                  <td>Célula</td>
+                </tr>
+                <tr>
+                  <th scope="row">3</th>
+                  <td>Célula</td>
+                  <td>Célula</td>
+                  <td>Célula</td>
+                  <td>Célula</td>
+                  <td>Célula</td>
+                  <td>Célula</td>
+                  <td>Célula</td>
+                  <td>Célula</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+          <!-- block:end ART-36 -->
+        </div>
+      </section>
+
+      <!-- ART-37 -->
+      <section id="art-37" class="mb-5 card">
+        <div class="d-flex align-items-center gap-2 card-header">
+          <span class="badge text-bg-secondary">ART-37</span>
+          <small class="text-body-secondary">Table responsive -lg</small>
+        </div>
+        <div class="card-body">
+          <!-- block:start ART-37 | name: Table responsive -lg | src: ref/src/site/src/content/docs/content/tables.mdx:744-796 + ref/src/site/data/breakpoints.yml:19-23 | ux: W3C WAI tutorials, Tables -->
+          <div class="table-responsive-lg">
+            <table class="table">
+              <thead>
+                <tr>
+                  <th scope="col">#</th>
+                  <th scope="col">Cabeçalho</th>
+                  <th scope="col">Cabeçalho</th>
+                  <th scope="col">Cabeçalho</th>
+                  <th scope="col">Cabeçalho</th>
+                  <th scope="col">Cabeçalho</th>
+                  <th scope="col">Cabeçalho</th>
+                  <th scope="col">Cabeçalho</th>
+                  <th scope="col">Cabeçalho</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <th scope="row">1</th>
+                  <td>Célula</td>
+                  <td>Célula</td>
+                  <td>Célula</td>
+                  <td>Célula</td>
+                  <td>Célula</td>
+                  <td>Célula</td>
+                  <td>Célula</td>
+                  <td>Célula</td>
+                </tr>
+                <tr>
+                  <th scope="row">2</th>
+                  <td>Célula</td>
+                  <td>Célula</td>
+                  <td>Célula</td>
+                  <td>Célula</td>
+                  <td>Célula</td>
+                  <td>Célula</td>
+                  <td>Célula</td>
+                  <td>Célula</td>
+                </tr>
+                <tr>
+                  <th scope="row">3</th>
+                  <td>Célula</td>
+                  <td>Célula</td>
+                  <td>Célula</td>
+                  <td>Célula</td>
+                  <td>Célula</td>
+                  <td>Célula</td>
+                  <td>Célula</td>
+                  <td>Célula</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+          <!-- block:end ART-37 -->
+        </div>
+      </section>
+
+      <!-- ART-38 -->
+      <section id="art-38" class="mb-5 card">
+        <div class="d-flex align-items-center gap-2 card-header">
+          <span class="badge text-bg-secondary">ART-38</span>
+          <small class="text-body-secondary">Table responsive -xl</small>
+        </div>
+        <div class="card-body">
+          <!-- block:start ART-38 | name: Table responsive -xl | src: ref/src/site/src/content/docs/content/tables.mdx:744-796 + ref/src/site/data/breakpoints.yml:25-29 | ux: W3C WAI tutorials, Tables -->
+          <div class="table-responsive-xl">
+            <table class="table">
+              <thead>
+                <tr>
+                  <th scope="col">#</th>
+                  <th scope="col">Cabeçalho</th>
+                  <th scope="col">Cabeçalho</th>
+                  <th scope="col">Cabeçalho</th>
+                  <th scope="col">Cabeçalho</th>
+                  <th scope="col">Cabeçalho</th>
+                  <th scope="col">Cabeçalho</th>
+                  <th scope="col">Cabeçalho</th>
+                  <th scope="col">Cabeçalho</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <th scope="row">1</th>
+                  <td>Célula</td>
+                  <td>Célula</td>
+                  <td>Célula</td>
+                  <td>Célula</td>
+                  <td>Célula</td>
+                  <td>Célula</td>
+                  <td>Célula</td>
+                  <td>Célula</td>
+                </tr>
+                <tr>
+                  <th scope="row">2</th>
+                  <td>Célula</td>
+                  <td>Célula</td>
+                  <td>Célula</td>
+                  <td>Célula</td>
+                  <td>Célula</td>
+                  <td>Célula</td>
+                  <td>Célula</td>
+                  <td>Célula</td>
+                </tr>
+                <tr>
+                  <th scope="row">3</th>
+                  <td>Célula</td>
+                  <td>Célula</td>
+                  <td>Célula</td>
+                  <td>Célula</td>
+                  <td>Célula</td>
+                  <td>Célula</td>
+                  <td>Célula</td>
+                  <td>Célula</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+          <!-- block:end ART-38 -->
+        </div>
+      </section>
+
+      <!-- ART-39 -->
+      <section id="art-39" class="mb-5 card">
+        <div class="d-flex align-items-center gap-2 card-header">
+          <span class="badge text-bg-secondary">ART-39</span>
+          <small class="text-body-secondary">Table responsive -xxl</small>
+        </div>
+        <div class="card-body">
+          <!-- block:start ART-39 | name: Table responsive -xxl | src: ref/src/site/src/content/docs/content/tables.mdx:744-796 + ref/src/site/data/breakpoints.yml:31-35 | ux: W3C WAI tutorials, Tables -->
+          <div class="table-responsive-xxl">
+            <table class="table">
+              <thead>
+                <tr>
+                  <th scope="col">#</th>
+                  <th scope="col">Cabeçalho</th>
+                  <th scope="col">Cabeçalho</th>
+                  <th scope="col">Cabeçalho</th>
+                  <th scope="col">Cabeçalho</th>
+                  <th scope="col">Cabeçalho</th>
+                  <th scope="col">Cabeçalho</th>
+                  <th scope="col">Cabeçalho</th>
+                  <th scope="col">Cabeçalho</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <th scope="row">1</th>
+                  <td>Célula</td>
+                  <td>Célula</td>
+                  <td>Célula</td>
+                  <td>Célula</td>
+                  <td>Célula</td>
+                  <td>Célula</td>
+                  <td>Célula</td>
+                  <td>Célula</td>
+                </tr>
+                <tr>
+                  <th scope="row">2</th>
+                  <td>Célula</td>
+                  <td>Célula</td>
+                  <td>Célula</td>
+                  <td>Célula</td>
+                  <td>Célula</td>
+                  <td>Célula</td>
+                  <td>Célula</td>
+                  <td>Célula</td>
+                </tr>
+                <tr>
+                  <th scope="row">3</th>
+                  <td>Célula</td>
+                  <td>Célula</td>
+                  <td>Célula</td>
+                  <td>Célula</td>
+                  <td>Célula</td>
+                  <td>Célula</td>
+                  <td>Célula</td>
+                  <td>Célula</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+          <!-- block:end ART-39 -->
+        </div>
+      </section>
+
+      <!-- ART-40 -->
+      <section id="art-40" class="mb-5 card">
+        <div class="d-flex align-items-center gap-2 card-header">
+          <span class="badge text-bg-secondary">ART-40</span>
+          <small class="text-body-secondary">Pagination</small>
+        </div>
+        <div class="card-body">
+          <!-- block:start ART-40 | name: Pagination | src: ref/src/site/src/content/docs/components/pagination.mdx:13-21 | ux: NN/g Pagination -->
+          <nav aria-label="Navegação de páginas">
+            <ul class="pagination">
+              <li class="page-item"><a class="page-link" href="#">Anterior</a></li>
+              <li class="page-item"><a class="page-link" href="#">1</a></li>
+              <li class="page-item"><a class="page-link" href="#">2</a></li>
+              <li class="page-item"><a class="page-link" href="#">3</a></li>
+              <li class="page-item"><a class="page-link" href="#">Próxima</a></li>
+            </ul>
+          </nav>
+          <!-- block:end ART-40 -->
         </div>
       </section>
     </main>
