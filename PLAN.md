@@ -56,7 +56,7 @@ Closed inventory. Anything not listed here is out of scope (see `CLAUDE.md`).
 - [ ] Link to full-page layout `layouts/blog.html` (Example `blog`: header, featured post, main + sidebar). The blog layout is built only in the layouts.html session, because `blog.css` sets the font of every heading on the page.
 - [x] Scrollspy (Docs: list group variant).
 - [x] Typography (Docs): headings, display, lead, inline text elements, abbreviations, blockquotes (source, alignment), lists (unstyled, inline, description list).
-- [ ] Images and figures (Docs): responsive, thumbnail, alignment, figure with caption.
+- [x] Images and figures (Docs): responsive, thumbnail, alignment, figure with caption.
 - [ ] Tables (Docs): striped rows/columns, hover, active, bordered, borderless, small, group dividers, vertical alignment, caption, responsive. Exclude the `table-dark` variants (dark variants, as "dark dropdowns").
 - [ ] Breadcrumb at top, pagination at bottom.
 - UX: Bringhurst (measure 45–75 characters), NN/g (scanning, legibility).
