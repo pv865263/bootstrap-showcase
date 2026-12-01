@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Navbar fixa embaixo — Bootstrap Showcase</title>
+    <link id="css-default" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+  </head>
+  <body>
+    <!-- block:start LAYOUT-14 | name: Fixed bottom navbar | src: ref/examples/navbar-bottom/index.html | ux: NN/g (navigation) -->
+    <main class="container">
+      <div class="bg-body-tertiary p-5 rounded mt-3">
+        <h1>Exemplo de navbar inferior</h1>
+        <p class="lead">
+          Lorem ipsum dolor sit amet, consectetur adipiscing elit sed do eiusmod tempor magna.
+        </p>
+        <a
+          class="btn btn-lg btn-primary"
+          href="../components/navbar"
+          role="button"
+          >Ver documentação &raquo;</a
+        >
+      </div>
+    </main>
+    <nav class="navbar fixed-bottom navbar-expand-sm navbar-dark bg-dark">
+      <div class="container-fluid">
+        <a class="navbar-brand" href="../layouts.html">Navbar inferior</a>
+        <button
+          class="navbar-toggler"
+          type="button"
+          data-bs-toggle="collapse"
+          data-bs-target="#navbarCollapse"
+          aria-controls="navbarCollapse"
+          aria-expanded="false"
+          aria-label="Alternar navegação"
+        >
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="navbarCollapse">
+          <ul class="navbar-nav">
+            <li class="nav-item">
+              <a class="nav-link active" aria-current="page" href="../index.html">Início</a>
+            </li>
+            <li class="nav-item"><a class="nav-link" href="../layouts.html">Layouts</a></li>
+            <li class="nav-item">
+              <a class="nav-link disabled" aria-disabled="true">Cards</a>
+            </li>
+            <li class="nav-item dropup">
+              <a
+                class="nav-link dropdown-toggle"
+                href="#"
+                data-bs-toggle="dropdown"
+                aria-expanded="false"
+                >Suspenso</a
+              >
+              <ul class="dropdown-menu">
+                <li><a class="dropdown-item" href="#">Ação</a></li>
+                <li><a class="dropdown-item" href="#">Outra ação</a></li>
+                <li>
+                  <a class="dropdown-item" href="#">Outra coisa aqui</a>
+                </li>
+              </ul>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+    <!-- block:end LAYOUT-14 -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+  </body>
+</html>

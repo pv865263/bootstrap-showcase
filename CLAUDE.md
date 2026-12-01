@@ -41,8 +41,9 @@ You are an assembler, not an author. Your job is to locate official markup, copy
    - Contact form: prevent real submit; show the toast when the form is valid.
    - Checkbox `indeterminate` state for the demo checkbox.
    - Theme page: HEX readout of CSS variables and default/custom CSS toggle.
-5. **Official doc snippets** (tooltip and popover init, form validation, live toast and alert triggers) go verbatim into `js/docs-snippets.js`, each with a `// source:` comment. They do not count toward the 70 lines.
-6. **No color modes.** No `data-bs-theme` anywhere. Only exception: the carousel dark variant block, exactly as in the docs.
+   No third-party libraries anywhere, layouts included: when an example script needs one (Chart.js in `dashboard`), do not load the library or the script; keep the official markup and note it in `BLOCKS.md` under "Known issues".
+5. **Official doc snippets** (tooltip and popover init, form validation, live toast and alert triggers) go verbatim into `js/docs-snippets.js`, each with a `// source:` comment. They do not count toward the 70 lines. An example script that is the same code as an official doc snippet (`checkout.js` = form validation, `sidebars.js` = tooltip init) is not copied: put the snippet from its docs page into `js/docs-snippets.js` and load that file.
+6. **No color modes.** No `data-bs-theme` anywhere. Two exceptions, both exactly as in the source: the carousel dark variant block, and `data-bs-theme="dark"` on an element inside a `layouts/` page (component theming, for example a dark navbar or header). Never on `<html>`. The color-mode chrome of the examples is never copied: `data-bs-theme="auto"` on `<html>`, `color-modes.js`, the theme toggle dropdown, its SVG sprite, and the `.bd-mode-toggle` rules.
 7. **Allowed changes to official markup:** text to lorem ipsum, image and media `src` to files in `assets/`, IDs made unique, nav links remapped to showcase pages. Nothing else. No "improvements". Shortening or deleting source text is not allowed: replace it with lorem ipsum of similar length.
 8. **Scope:** anything not listed in `PLAN.md` is out of scope. Ask before adding.
 9. **Media in hidden containers does not pause.** Do not add code for it. Document it in `BLOCKS.md` under "Known issues".
@@ -74,7 +75,7 @@ Allowed UX references: the Bootstrap example itself, Nielsen Norman Group, GOV.U
 - Typographic hierarchy only with native classes: `display-*`, `h1`–`h6`, `.lead`, `fw-*`, `.small`, `text-body-secondary`. No custom font sizes.
 - Spacing only from the spacer scale (0–5). Sections use `py-5`; elements inside sections use `mb-3` / `mb-4`.
 - Left-aligned text, except heroes and short CTAs.
-- One `h1` per page. Heading levels never skip. Use `header`, `nav`, `main`, `footer` landmarks.
+- One `h1` per page. Heading levels never skip. Use `header`, `nav`, `main`, `footer` landmarks. This applies to your own markup (intro, wrappers); official markup keeps its heading tags, and any extra `h1` or skipped level goes to `BLOCKS.md` "Known issues".
 - Each page starts with a short intro: `h1`, one `.lead` sentence, and an in-page index (list of block IDs as anchor links).
 
 ## Site switcher
@@ -88,6 +89,16 @@ Allowed UX references: the Bootstrap example itself, Nielsen Norman Group, GOV.U
 - Navbars with `fixed-top` or `fixed-bottom` are never partials. They appear only as full-page layouts in `layouts/`.
 - Header and navbar partials keep the example's link count. Map links to: Início, Layouts, Cards, Componentes, Contato. Footer partials with link columns list all pages, grouped.
 
+## Layout pages (`layouts/`)
+
+- Each template from `PLAN.md` is a standalone page in `layouts/`, copied from its example. No slots, no `js/site.js`, no page intro, no `css-custom` link.
+- Head: `<meta charset>`, `<meta name="viewport">`, `<title>`, the Bootstrap CSS tag from "Stack", then its overlay CSS with `../css/examples/` paths. Do not copy the example's `canonical` link or its `generator` and `theme-color` meta tags.
+- End of body: the Bootstrap bundle tag from "Stack", then `../js/docs-snippets.js` only when the template needs a doc snippet.
+- The template markup inside `<body>` sits between `block:start` and `block:end` markers, without the label row.
+- Paths from `layouts/`: `../assets/img/`, `../css/examples/`, `../js/`.
+- Links: the brand link goes to `../layouts.html`; primary nav links are remapped to showcase pages (`../index.html` and so on), keeping the link count; every other link stays as in the source.
+- Gallery on `layouts.html`: one card per template: `section.card.mb-5 > .card-header` (badge row) `+ .card-body` (`.ratio.ratio-16x9` with `<iframe src="layouts/<file>.html" title="Prévia: <name>" loading="lazy">`) `+ .card-footer.bg-body` (link "Abrir em página inteira").
+
 ## Theme files
 
 - `theme/_variables.scss` and `theme/bootstrap.min.css` are exported by Pedro from bootstrap.build.
@@ -100,12 +111,12 @@ Allowed UX references: the Bootstrap example itself, Nielsen Norman Group, GOV.U
 3. Audit and report as a checklist:
    - Every block has `block:start` / `block:end`, `src` and `ux`.
    - No `<style>` in any HTML file, no CSS outside `css/examples/`, and every file in `css/examples/` is listed in the "Overlay CSS" column of `BLOCKS.md`.
-   - No `data-bs-theme` (except the carousel dark block), no inline `style` that differs from the source.
-   - One `h1`; heading levels never skip.
+   - No `data-bs-theme` (except the carousel dark block and element-level `data-bs-theme="dark"` in `layouts/` pages), no inline `style` that differs from the source.
+   - One `h1` and no skipped heading level in your own markup; official markup violations listed for "Known issues".
    - `js/site.js` is 70 lines or fewer.
    - Every asset and partial loads (no 404 in the server log).
    - Accessibility, static review: report the findings of a manual WCAG 2.2 AA check of the page markup (landmarks, heading order, link and button names, form labels, image alt text, duplicate IDs across the page and its loaded partials, focus order). Do not claim a contrast or screen-reader result you cannot measure.
    - Accessibility, automated: Pedro runs Lighthouse (Accessibility category) in Chrome DevTools on the served page and pastes the failures. Do not try to run it yourself.
 4. Add the page's rows to `BLOCKS.md` and tick the page in `PLAN.md`.
-5. Commit with message `page: <filename>`.
-6. Stop. One page per session.
+5. Commit with message `page: <filename>`, or `page: <filename> (stage N: <group>)` when the approved plan splits the page into stages.
+6. Stop. One page per session, or one stage per session when the plan has stages.
