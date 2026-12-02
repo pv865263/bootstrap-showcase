@@ -68,7 +68,7 @@ Closed inventory. Anything not listed here is out of scope (see `CLAUDE.md`).
 - UX: Müller-Brockmann (grid systems), NN/g (layout, visual hierarchy).
 
 ### cards.html — Cards
-- [ ] Anatomy (Docs): body; titles, text, links; images; list groups; kitchen sink; header and footer; sizing; text alignment; navigation in header; image caps; image overlay; horizontal; background and color; border.
+- [x] Anatomy (Docs): body; titles, text, links; images; list groups; kitchen sink; header and footer; sizing; text alignment; navigation in header; image caps; image overlay; horizontal; background and color; border.
 - [ ] Composed patterns, one official source each (decisions 2026-12-01):
   - Article/news card: Example `blog` featured card (`ref/examples/blog/index.html:300-340`), SVG thumbnail kept, `blog-inline.css`, no `blog.css` (it sets the font of every heading), so no `.h-md-250` (Known issue).
   - Product card: one card from Example `album` (`ref/examples/album/index.html:272-316`), SVG placeholder kept, `album-inline.css`.
