@@ -7,6 +7,8 @@
     <title>Cards — Bootstrap Showcase</title>
     <link id="css-default" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
     <link id="css-custom" href="theme/bootstrap.min.css" rel="stylesheet" disabled>
+    <link rel="stylesheet" href="css/examples/blog-inline.css">
+    <link rel="stylesheet" href="css/examples/album-inline.css">
   </head>
   <body>
     <div id="slot-top"></div>
@@ -39,8 +41,26 @@
           <li><a href="#card-20">CARD-20 — Horizontal</a></li>
           <li><a href="#card-21">CARD-21 — Background and color</a></li>
           <li><a href="#card-22">CARD-22 — Border</a></li>
+          <li><a href="#card-23">CARD-23 — Article card</a></li>
+          <li><a href="#card-24">CARD-24 — Product card</a></li>
+          <li><a href="#card-25">CARD-25 — Pricing cards</a></li>
+          <li><a href="#card-26">CARD-26 — Fully clickable card</a></li>
+          <li><a href="#card-27">CARD-27 — Stretched link conflict</a></li>
+          <li><a href="#card-28">CARD-28 — Skeleton card</a></li>
+          <li><a href="#card-29">CARD-29 — Equal height</a></li>
+          <li><a href="#card-30">CARD-30 — Responsive row-cols</a></li>
+          <li><a href="#card-31">CARD-31 — Card group</a></li>
         </ul>
       </nav>
+
+      <svg class="d-none">
+        <symbol id="chevron-right" viewBox="0 0 16 16">
+          <path
+            fill-rule="evenodd"
+            d="M4.646 1.646a.5.5 0 0 1 .708 0l6 6a.5.5 0 0 1 0 .708l-6 6a.5.5 0 0 1-.708-.708L10.293 8 4.646 2.354a.5.5 0 0 1 0-.708z"
+          ></path>
+        </symbol>
+      </svg>
 
       <!-- CARD-01 -->
       <section id="card-01" class="mb-5 card">
@@ -667,6 +687,413 @@
             </div>
           </div>
           <!-- block:end CARD-22 -->
+        </div>
+      </section>
+
+      <!-- CARD-23 -->
+      <section id="card-23" class="mb-5 card">
+        <div class="d-flex align-items-center gap-2 card-header">
+          <span class="badge text-bg-secondary">CARD-23</span>
+          <small class="text-body-secondary">Article card</small>
+        </div>
+        <div class="card-body">
+          <!-- block:start CARD-23 | name: Article card | src: ref/examples/blog/index.html:300-340 | ux: NN/g Cards -->
+          <div class="col-md-6">
+            <div
+              class="row g-0 border rounded overflow-hidden flex-md-row mb-4 shadow-sm h-md-250 position-relative"
+            >
+              <div class="col p-4 d-flex flex-column position-static">
+                <strong class="d-inline-block mb-2 text-primary-emphasis"
+                  >Lorem</strong
+                >
+                <h3 class="mb-0">Lorem ipsum</h3>
+                <div class="mb-1 text-body-secondary">Lorem ipsum</div>
+                <p class="card-text mb-auto">
+                  Lorem ipsum dolor sit amet consectetur adipiscing elit sed do eiusmod tempor incididunt ut labore et.
+                </p>
+                <a
+                  href="#"
+                  class="icon-link gap-1 icon-link-hover stretched-link"
+                >
+                  Continuar lendo
+                  <svg class="bi" aria-hidden="true">
+                    <use xlink:href="#chevron-right"></use>
+                  </svg>
+                </a>
+              </div>
+              <div class="col-auto d-none d-lg-block">
+                <svg
+                  aria-label="Imagem de exemplo: Miniatura"
+                  class="bd-placeholder-img"
+                  height="250"
+                  preserveAspectRatio="xMidYMid slice"
+                  role="img"
+                  width="200"
+                  xmlns="http://www.w3.org/2000/svg"
+                >
+                  <title>Imagem de exemplo</title>
+                  <rect width="100%" height="100%" fill="#55595c"></rect>
+                  <text x="50%" y="50%" fill="#eceeef" dy=".3em">Miniatura</text>
+                </svg>
+              </div>
+            </div>
+          </div>
+          <!-- block:end CARD-23 -->
+        </div>
+      </section>
+
+      <!-- CARD-24 -->
+      <section id="card-24" class="mb-5 card">
+        <div class="d-flex align-items-center gap-2 card-header">
+          <span class="badge text-bg-secondary">CARD-24</span>
+          <small class="text-body-secondary">Product card</small>
+        </div>
+        <div class="card-body">
+          <!-- block:start CARD-24 | name: Product card | src: ref/examples/album/index.html:272-316 | ux: NN/g Cards -->
+          <div class="col">
+            <div class="card shadow-sm">
+              <svg
+                aria-label="Imagem de exemplo: Miniatura"
+                class="bd-placeholder-img card-img-top"
+                height="225"
+                preserveAspectRatio="xMidYMid slice"
+                role="img"
+                width="100%"
+                xmlns="http://www.w3.org/2000/svg"
+              >
+                <title>Imagem de exemplo</title>
+                <rect width="100%" height="100%" fill="#55595c"></rect>
+                <text x="50%" y="50%" fill="#eceeef" dy=".3em">
+                  Miniatura
+                </text>
+              </svg>
+              <div class="card-body">
+                <p class="card-text">
+                  Lorem ipsum dolor sit amet consectetur adipiscing elit sed do eiusmod tempor incididunt ut labore et dolore magna aliqua enim ad minim veniam.
+                </p>
+                <div
+                  class="d-flex justify-content-between align-items-center"
+                >
+                  <div class="btn-group">
+                    <button
+                      type="button"
+                      class="btn btn-sm btn-outline-secondary"
+                    >
+                      Ver
+                    </button>
+                    <button
+                      type="button"
+                      class="btn btn-sm btn-outline-secondary"
+                    >
+                      Editar
+                    </button>
+                  </div>
+                  <small class="text-body-secondary">Lorem ipsum</small>
+                </div>
+              </div>
+            </div>
+          </div>
+          <!-- block:end CARD-24 -->
+        </div>
+      </section>
+
+      <!-- CARD-25 -->
+      <section id="card-25" class="mb-5 card">
+        <div class="d-flex align-items-center gap-2 card-header">
+          <span class="badge text-bg-secondary">CARD-25</span>
+          <small class="text-body-secondary">Pricing cards</small>
+        </div>
+        <div class="card-body">
+          <!-- block:start CARD-25 | name: Pricing cards | src: ref/examples/pricing/index.html:258-325 | ux: NN/g Cards -->
+          <div class="row row-cols-1 row-cols-md-3 mb-3 text-center">
+            <div class="col">
+              <div class="card mb-4 rounded-3 shadow-sm">
+                <div class="card-header py-3">
+                  <h4 class="my-0 fw-normal">Lorem</h4>
+                </div>
+                <div class="card-body">
+                  <h1 class="card-title pricing-card-title">
+                    $0<small class="text-body-secondary fw-light">/mês</small>
+                  </h1>
+                  <ul class="list-unstyled mt-3 mb-4">
+                    <li>Lorem ipsum dolor</li>
+                    <li>Lorem ipsum dolor sit</li>
+                    <li>Lorem ipsum</li>
+                    <li>Lorem ipsum dolor</li>
+                  </ul>
+                  <button
+                    type="button"
+                    class="w-100 btn btn-lg btn-outline-primary"
+                  >
+                    Cadastre-se grátis
+                  </button>
+                </div>
+              </div>
+            </div>
+            <div class="col">
+              <div class="card mb-4 rounded-3 shadow-sm">
+                <div class="card-header py-3">
+                  <h4 class="my-0 fw-normal">Ipsum</h4>
+                </div>
+                <div class="card-body">
+                  <h1 class="card-title pricing-card-title">
+                    $15<small class="text-body-secondary fw-light">/mês</small>
+                  </h1>
+                  <ul class="list-unstyled mt-3 mb-4">
+                    <li>Lorem ipsum dolor</li>
+                    <li>Lorem ipsum dolor sit</li>
+                    <li>Lorem ipsum dolor</li>
+                    <li>Lorem ipsum dolor</li>
+                  </ul>
+                  <button type="button" class="w-100 btn btn-lg btn-primary">
+                    Começar
+                  </button>
+                </div>
+              </div>
+            </div>
+            <div class="col">
+              <div class="card mb-4 rounded-3 shadow-sm border-primary">
+                <div class="card-header py-3 text-bg-primary border-primary">
+                  <h4 class="my-0 fw-normal">Dolor</h4>
+                </div>
+                <div class="card-body">
+                  <h1 class="card-title pricing-card-title">
+                    $29<small class="text-body-secondary fw-light">/mês</small>
+                  </h1>
+                  <ul class="list-unstyled mt-3 mb-4">
+                    <li>Lorem ipsum dolor</li>
+                    <li>Lorem ipsum dolor sit</li>
+                    <li>Lorem ipsum dolor sit</li>
+                    <li>Lorem ipsum dolor</li>
+                  </ul>
+                  <button type="button" class="w-100 btn btn-lg btn-primary">
+                    Fale conosco
+                  </button>
+                </div>
+              </div>
+            </div>
+          </div>
+          <!-- block:end CARD-25 -->
+        </div>
+      </section>
+
+      <!-- CARD-26 -->
+      <section id="card-26" class="mb-5 card">
+        <div class="d-flex align-items-center gap-2 card-header">
+          <span class="badge text-bg-secondary">CARD-26</span>
+          <small class="text-body-secondary">Fully clickable card</small>
+        </div>
+        <div class="card-body">
+          <!-- block:start CARD-26 | name: Fully clickable card | src: ref/src/site/src/content/docs/helpers/stretched-link.mdx:12-19 | ux: NN/g Cards -->
+          <div class="card" style="width: 18rem;">
+            <img src="assets/img/landscape-01.jpg" class="card-img-top" alt="Imagem de exemplo">
+            <div class="card-body">
+              <h5 class="card-title">Lorem ipsum dolor sit</h5>
+              <p class="card-text">Lorem ipsum dolor sit amet consectetur adipiscing elit sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.</p>
+              <a href="#" class="btn btn-primary stretched-link">Saiba mais</a>
+            </div>
+          </div>
+          <!-- block:end CARD-26 -->
+        </div>
+      </section>
+
+      <!-- CARD-27 -->
+      <section id="card-27" class="mb-5 card">
+        <div class="d-flex align-items-center gap-2 card-header">
+          <span class="badge text-bg-secondary">CARD-27</span>
+          <small class="text-body-secondary">Stretched link conflict</small>
+        </div>
+        <div class="card-body">
+          <!-- block:start CARD-27 | name: Stretched link conflict | src: ref/src/site/src/content/docs/helpers/stretched-link.mdx:52-64 | ux: NN/g Cards -->
+          <div class="card" style="width: 18rem;">
+            <img src="assets/img/landscape-02.jpg" class="card-img-top" alt="Imagem de exemplo">
+            <div class="card-body">
+              <h5 class="card-title">Lorem ipsum dolor sit</h5>
+              <p class="card-text">Lorem ipsum dolor sit amet consectetur adipiscing elit sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.</p>
+              <p class="card-text">
+                <a href="#" class="stretched-link text-danger" style="position: relative;">Lorem ipsum dolor sit amet consectetur adipiscing <code>position: relative</code> Lorem ipsum dolor sit amet</a>
+              </p>
+              <p class="card-text bg-body-tertiary" style="transform: rotate(0);">
+                Lorem <a href="#" class="text-warning stretched-link">Lorem ipsum</a> dolor sit amet consectetur adipiscing elit <code>p</code>-tag, sed do eiusmod tempor incididunt ut labore.
+              </p>
+            </div>
+          </div>
+          <!-- block:end CARD-27 -->
+        </div>
+      </section>
+
+      <!-- CARD-28 -->
+      <section id="card-28" class="mb-5 card">
+        <div class="d-flex align-items-center gap-2 card-header">
+          <span class="badge text-bg-secondary">CARD-28</span>
+          <small class="text-body-secondary">Skeleton card</small>
+        </div>
+        <div class="card-body">
+          <!-- block:start CARD-28 | name: Skeleton card | src: ref/src/site/src/content/docs/components/placeholders.mdx:45-72 | ux: NN/g Cards -->
+          <div class="card">
+            <img src="assets/img/landscape-01.jpg" class="card-img-top" alt="Imagem de exemplo">
+            <div class="card-body">
+              <h5 class="card-title">Lorem ipsum</h5>
+              <p class="card-text">Lorem ipsum dolor sit amet consectetur adipiscing elit sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.</p>
+              <a href="#" class="btn btn-primary">Saiba mais</a>
+            </div>
+          </div>
+
+          <div class="card" aria-hidden="true">
+            <img src="assets/img/landscape-02.jpg" class="card-img-top" alt="Imagem de exemplo">
+            <div class="card-body">
+              <h5 class="card-title placeholder-glow">
+                <span class="placeholder col-6"></span>
+              </h5>
+              <p class="card-text placeholder-glow">
+                <span class="placeholder col-7"></span>
+                <span class="placeholder col-4"></span>
+                <span class="placeholder col-4"></span>
+                <span class="placeholder col-6"></span>
+                <span class="placeholder col-8"></span>
+              </p>
+              <a class="btn btn-primary disabled placeholder col-6" aria-disabled="true"></a>
+            </div>
+          </div>
+          <!-- block:end CARD-28 -->
+        </div>
+      </section>
+
+      <!-- CARD-29 -->
+      <section id="card-29" class="mb-5 card">
+        <div class="d-flex align-items-center gap-2 card-header">
+          <span class="badge text-bg-secondary">CARD-29</span>
+          <small class="text-body-secondary">Equal height</small>
+        </div>
+        <div class="card-body">
+          <!-- block:start CARD-29 | name: Equal height | src: ref/src/site/src/content/docs/components/card.mdx:577-614 | ux: NN/g Cards -->
+          <div class="row row-cols-1 row-cols-md-3 g-4">
+            <div class="col">
+              <div class="card h-100">
+                <img src="assets/img/landscape-01.jpg" class="card-img-top" alt="Imagem de exemplo">
+                <div class="card-body">
+                  <h5 class="card-title">Lorem ipsum</h5>
+                  <p class="card-text">Lorem ipsum dolor sit amet consectetur adipiscing elit sed do eiusmod tempor incididunt ut labore et dolore magna aliqua enim ad minim veniam.</p>
+                </div>
+              </div>
+            </div>
+            <div class="col">
+              <div class="card h-100">
+                <img src="assets/img/landscape-02.jpg" class="card-img-top" alt="Imagem de exemplo">
+                <div class="card-body">
+                  <h5 class="card-title">Lorem ipsum</h5>
+                  <p class="card-text">Lorem ipsum dolor sit amet.</p>
+                </div>
+              </div>
+            </div>
+            <div class="col">
+              <div class="card h-100">
+                <img src="assets/img/landscape-01.jpg" class="card-img-top" alt="Imagem de exemplo">
+                <div class="card-body">
+                  <h5 class="card-title">Lorem ipsum</h5>
+                  <p class="card-text">Lorem ipsum dolor sit amet consectetur adipiscing elit sed do eiusmod tempor incididunt ut labore et.</p>
+                </div>
+              </div>
+            </div>
+            <div class="col">
+              <div class="card h-100">
+                <img src="assets/img/landscape-02.jpg" class="card-img-top" alt="Imagem de exemplo">
+                <div class="card-body">
+                  <h5 class="card-title">Lorem ipsum</h5>
+                  <p class="card-text">Lorem ipsum dolor sit amet consectetur adipiscing elit sed do eiusmod tempor incididunt ut labore et dolore magna aliqua enim ad minim veniam.</p>
+                </div>
+              </div>
+            </div>
+          </div>
+          <!-- block:end CARD-29 -->
+        </div>
+      </section>
+
+      <!-- CARD-30 -->
+      <section id="card-30" class="mb-5 card">
+        <div class="d-flex align-items-center gap-2 card-header">
+          <span class="badge text-bg-secondary">CARD-30</span>
+          <small class="text-body-secondary">Responsive row-cols</small>
+        </div>
+        <div class="card-body">
+          <!-- block:start CARD-30 | name: Responsive row-cols | src: ref/src/site/src/content/docs/components/card.mdx:495-532 | ux: NN/g Cards -->
+          <div class="row row-cols-1 row-cols-md-2 g-4">
+            <div class="col">
+              <div class="card">
+                <img src="assets/img/landscape-01.jpg" class="card-img-top" alt="Imagem de exemplo">
+                <div class="card-body">
+                  <h5 class="card-title">Lorem ipsum</h5>
+                  <p class="card-text">Lorem ipsum dolor sit amet consectetur adipiscing elit sed do eiusmod tempor incididunt ut labore et dolore magna aliqua enim ad minim veniam.</p>
+                </div>
+              </div>
+            </div>
+            <div class="col">
+              <div class="card">
+                <img src="assets/img/landscape-02.jpg" class="card-img-top" alt="Imagem de exemplo">
+                <div class="card-body">
+                  <h5 class="card-title">Lorem ipsum</h5>
+                  <p class="card-text">Lorem ipsum dolor sit amet consectetur adipiscing elit sed do eiusmod tempor incididunt ut labore et dolore magna aliqua enim ad minim veniam.</p>
+                </div>
+              </div>
+            </div>
+            <div class="col">
+              <div class="card">
+                <img src="assets/img/landscape-01.jpg" class="card-img-top" alt="Imagem de exemplo">
+                <div class="card-body">
+                  <h5 class="card-title">Lorem ipsum</h5>
+                  <p class="card-text">Lorem ipsum dolor sit amet consectetur adipiscing elit sed do eiusmod tempor incididunt ut labore et.</p>
+                </div>
+              </div>
+            </div>
+            <div class="col">
+              <div class="card">
+                <img src="assets/img/landscape-02.jpg" class="card-img-top" alt="Imagem de exemplo">
+                <div class="card-body">
+                  <h5 class="card-title">Lorem ipsum</h5>
+                  <p class="card-text">Lorem ipsum dolor sit amet consectetur adipiscing elit sed do eiusmod tempor incididunt ut labore et dolore magna aliqua enim ad minim veniam.</p>
+                </div>
+              </div>
+            </div>
+          </div>
+          <!-- block:end CARD-30 -->
+        </div>
+      </section>
+
+      <!-- CARD-31 -->
+      <section id="card-31" class="mb-5 card">
+        <div class="d-flex align-items-center gap-2 card-header">
+          <span class="badge text-bg-secondary">CARD-31</span>
+          <small class="text-body-secondary">Card group</small>
+        </div>
+        <div class="card-body">
+          <!-- block:start CARD-31 | name: Card group | src: ref/src/site/src/content/docs/components/card.mdx:429-454 | ux: NN/g Cards -->
+          <div class="card-group">
+            <div class="card">
+              <img src="assets/img/landscape-01.jpg" class="card-img-top" alt="Imagem de exemplo">
+              <div class="card-body">
+                <h5 class="card-title">Lorem ipsum</h5>
+                <p class="card-text">Lorem ipsum dolor sit amet consectetur adipiscing elit sed do eiusmod tempor incididunt ut labore et dolore magna aliqua enim ad minim veniam.</p>
+                <p class="card-text"><small class="text-body-secondary">Lorem ipsum dolor sit amet</small></p>
+              </div>
+            </div>
+            <div class="card">
+              <img src="assets/img/landscape-02.jpg" class="card-img-top" alt="Imagem de exemplo">
+              <div class="card-body">
+                <h5 class="card-title">Lorem ipsum</h5>
+                <p class="card-text">Lorem ipsum dolor sit amet consectetur adipiscing elit sed do eiusmod tempor incididunt.</p>
+                <p class="card-text"><small class="text-body-secondary">Lorem ipsum dolor sit amet</small></p>
+              </div>
+            </div>
+            <div class="card">
+              <img src="assets/img/landscape-01.jpg" class="card-img-top" alt="Imagem de exemplo">
+              <div class="card-body">
+                <h5 class="card-title">Lorem ipsum</h5>
+                <p class="card-text">Lorem ipsum dolor sit amet consectetur adipiscing elit sed do eiusmod tempor incididunt ut labore et. Ut enim ad minim veniam quis nostrud exercitation ullamco laboris nisi aliquip ex ea commodo.</p>
+                <p class="card-text"><small class="text-body-secondary">Lorem ipsum dolor sit amet</small></p>
+              </div>
+            </div>
+          </div>
+          <!-- block:end CARD-31 -->
         </div>
       </section>
     </main>

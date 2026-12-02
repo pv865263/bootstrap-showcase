@@ -69,7 +69,7 @@ Closed inventory. Anything not listed here is out of scope (see `CLAUDE.md`).
 
 ### cards.html — Cards
 - [x] Anatomy (Docs): body; titles, text, links; images; list groups; kitchen sink; header and footer; sizing; text alignment; navigation in header; image caps; image overlay; horizontal; background and color; border.
-- [ ] Composed patterns, one official source each (decisions 2026-12-01):
+- [x] Composed patterns, one official source each (decisions 2026-12-01):
   - Article/news card: Example `blog` featured card (`ref/examples/blog/index.html:300-340`), SVG thumbnail kept, `blog-inline.css`, no `blog.css` (it sets the font of every heading), so no `.h-md-250` (Known issue).
   - Product card: one card from Example `album` (`ref/examples/album/index.html:272-316`), SVG placeholder kept, `album-inline.css`.
   - Pricing card: Example `pricing` card row (`ref/examples/pricing/index.html:258-325`), without `pricing.css`.
@@ -78,7 +78,7 @@ Closed inventory. Anything not listed here is out of scope (see `CLAUDE.md`).
   - Skeleton card: Docs placeholders code block (`components/placeholders.mdx:45-72`); stacked without the docs-only wrapper (Known issue).
   - Not built, already in the catalog: Feature card = HOME-09 (index.html); Testimonial card = CARD-10 (card header with quote).
   - Removed (no single official source): profile/team card, event card with highlighted date, CTA card, card with footer actions.
-- [ ] Grid compositions (Docs `card.mdx`): equal height (`h-100`), responsive `row-cols`, `card-group`. Removed (no single official source): featured + secondary cards, horizontal scroll.
+- [x] Grid compositions (Docs `card.mdx`): equal height (`h-100`), responsive `row-cols`, `card-group`. Removed (no single official source): featured + secondary cards, horizontal scroll.
 - UX: NN/g (cards), Material Design 3 (card anatomy), Refactoring UI (hierarchy).
 
 ### carousel.html — Carrossel
