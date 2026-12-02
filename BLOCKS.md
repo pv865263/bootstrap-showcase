@@ -170,3 +170,14 @@
 | LAYOUT-17 | Three columns with row-cols-md-3 | layouts.html | ref/examples/grid/index.html:257-267 | Bootstrap example; NN/g (layout, visual hierarchy) | grid.css | color-contrast: <code> #D63384 on .themed-grid-col (rgba(112.52, 44.06, 249.44, .15) over white, about #EADFFE), 3.54:1, below 4.5:1; official markup and grid.css (Lighthouse color-contrast). |
 | LAYOUT-18 | Two columns, 2/3 + 1/3 | layouts.html | ref/examples/grid/index.html:286-289 | Bootstrap example; NN/g (layout, visual hierarchy) | grid.css | none |
 | LAYOUT-19 | Nesting | layouts.html | ref/examples/grid/index.html:295-315 | Bootstrap example; NN/g (layout, visual hierarchy) | grid.css | none |
+| CARD-01 | Body | cards.html | ref/src/site/src/content/docs/components/card.mdx:36-40 | NN/g Cards | none | — |
+| CARD-02 | Titles, text and links | cards.html | ref/src/site/src/content/docs/components/card.mdx:48-56 | NN/g Cards | none | h5 follows the page h1 with no h2 to h4 between (official markup; Lighthouse heading-order) |
+| CARD-03 | Image cap | cards.html | ref/src/site/src/content/docs/components/card.mdx:62-67 | NN/g Cards | none | — |
+| CARD-04 | List group | cards.html | ref/src/site/src/content/docs/components/card.mdx:73-79 | NN/g Cards | none | — |
+| CARD-05 | List group with header | cards.html | ref/src/site/src/content/docs/components/card.mdx:81-90 | NN/g Cards | none | — |
+| CARD-06 | List group with footer | cards.html | ref/src/site/src/content/docs/components/card.mdx:92-101 | NN/g Cards | none | — |
+| CARD-07 | Kitchen sink | cards.html | ref/src/site/src/content/docs/components/card.mdx:107-122 | NN/g Cards | none | h5 follows the page h1 with no h2 to h4 between (official markup; Lighthouse heading-order) |
+| CARD-08 | Header | cards.html | ref/src/site/src/content/docs/components/card.mdx:128-137 | NN/g Cards | none | h5 follows the page h1 with no h2 to h4 between (official markup; Lighthouse heading-order) |
+| CARD-09 | Header as heading | cards.html | ref/src/site/src/content/docs/components/card.mdx:141-148 | NN/g Cards | none | h5 card-header and h5 card-title follow the page h1 with no h2 to h4 between (official markup; Lighthouse heading-order) |
+| CARD-10 | Header with quote | cards.html | ref/src/site/src/content/docs/components/card.mdx:150-164 | NN/g Cards | none | — |
+| CARD-11 | Header and footer, centered | cards.html | ref/src/site/src/content/docs/components/card.mdx:166-178 | NN/g Cards | none | h5 follows the page h1 with no h2 to h4 between (official markup; Lighthouse heading-order) |

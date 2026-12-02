@@ -69,19 +69,16 @@ Closed inventory. Anything not listed here is out of scope (see `CLAUDE.md`).
 
 ### cards.html — Cards
 - [ ] Anatomy (Docs): body; titles, text, links; images; list groups; kitchen sink; header and footer; sizing; text alignment; navigation in header; image caps; image overlay; horizontal; background and color; border.
-- [ ] Composed patterns (each needs a source and a UX ref):
-  - Article/news card (Example `blog`)
-  - Product card (Examples `product`, `album`)
-  - Pricing card (Example `pricing`)
-  - Feature card (Example `features`, custom cards variant)
-  - Profile/team card (Example `album` + `rounded-circle` image)
-  - Testimonial card (Docs: card with blockquote)
-  - Event card with highlighted date (Docs + NN/g)
-  - CTA card (Docs)
-  - Fully clickable card (`stretched-link`, Docs helpers) — show the conflict with inner links
-  - Card with footer actions (button group)
-  - Skeleton card (Docs: placeholders)
-- [ ] Grid compositions: equal height (`h-100`), responsive `row-cols`, `card-group`, featured + secondary cards (grid only), horizontal scroll (`flex-nowrap` + `overflow-auto`).
+- [ ] Composed patterns, one official source each (decisions 2026-12-01):
+  - Article/news card: Example `blog` featured card (`ref/examples/blog/index.html:300-340`), SVG thumbnail kept, `blog-inline.css`, no `blog.css` (it sets the font of every heading), so no `.h-md-250` (Known issue).
+  - Product card: one card from Example `album` (`ref/examples/album/index.html:272-316`), SVG placeholder kept, `album-inline.css`.
+  - Pricing card: Example `pricing` card row (`ref/examples/pricing/index.html:258-325`), without `pricing.css`.
+  - Fully clickable card: Docs `stretched-link` card example (`helpers/stretched-link.mdx:12-19`).
+  - Stretched link conflict with inner links: Docs `stretched-link` containing-block example (`helpers/stretched-link.mdx:52-64`).
+  - Skeleton card: Docs placeholders code block (`components/placeholders.mdx:45-72`); stacked without the docs-only wrapper (Known issue).
+  - Not built, already in the catalog: Feature card = HOME-09 (index.html); Testimonial card = CARD-10 (card header with quote).
+  - Removed (no single official source): profile/team card, event card with highlighted date, CTA card, card with footer actions.
+- [ ] Grid compositions (Docs `card.mdx`): equal height (`h-100`), responsive `row-cols`, `card-group`. Removed (no single official source): featured + secondary cards, horizontal scroll.
 - UX: NN/g (cards), Material Design 3 (card anatomy), Refactoring UI (hierarchy).
 
 ### carousel.html — Carrossel
