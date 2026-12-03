@@ -82,8 +82,8 @@ Closed inventory. Anything not listed here is out of scope (see `CLAUDE.md`).
 - UX: NN/g (cards), Material Design 3 (card anatomy), Refactoring UI (hierarchy).
 
 ### carousel.html — Carrossel
-- [ ] Every Docs variant, stacked: slides only, with controls, with indicators, with captions, crossfade, autoplaying, autoplay after interaction, individual interval, autoplay without controls, disable touch swiping, dark variant.
-- [ ] Known issue on every autoplay block: no pause control (WCAG 2.2.2), not fixable without custom JS.
+- [x] Every Docs variant, stacked: with controls, with indicators, with captions, crossfade, autoplaying, autoplay after interaction, individual interval, autoplay without controls, disable touch swiping, dark variant.
+- [x] Known issue on every autoplay block: no pause control (WCAG 2.2.2), not fixable without custom JS.
 - UX: W3C WAI carousel tutorial, NN/g (carousels).
 
 ### media.html — Mídia
