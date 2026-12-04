@@ -44,7 +44,7 @@ You are an assembler, not an author. Your job is to locate official markup, copy
    No third-party libraries anywhere, layouts included: when an example script needs one (Chart.js in `dashboard`), do not load the library or the script; keep the official markup and note it in `BLOCKS.md` under "Known issues".
 5. **Official doc snippets** (tooltip and popover init, form validation, live toast and alert triggers) go verbatim into `js/docs-snippets.js`, each with a `// source:` comment. They do not count toward the 70 lines. An example script that is the same code as an official doc snippet (`checkout.js` = form validation, `sidebars.js` = tooltip init) is not copied: put the snippet from its docs page into `js/docs-snippets.js` and load that file.
 6. **No color modes.** No `data-bs-theme` anywhere. Two exceptions, both exactly as in the source: the carousel dark variant block, and `data-bs-theme="dark"` on an element inside a `layouts/` page (component theming, for example a dark navbar or header). Never on `<html>`. The color-mode chrome of the examples is never copied: `data-bs-theme="auto"` on `<html>`, `color-modes.js`, the theme toggle dropdown, its SVG sprite, and the `.bd-mode-toggle` rules.
-7. **Allowed changes to official markup:** text to lorem ipsum, image and media `src` to files in `assets/`, IDs made unique, nav links remapped to showcase pages. Nothing else. No "improvements". Shortening or deleting source text is not allowed: replace it with lorem ipsum of similar length.
+7. **Allowed changes to official markup:** text to lorem ipsum, image and media `src` to files in `assets/`, IDs made unique, nav links remapped to showcase pages. Nothing else. No "improvements". Shortening or deleting source text is not allowed: replace it with lorem ipsum of similar length. The only other permitted additions are in "Media blocks".
 8. **Scope:** anything not listed in `PLAN.md` is out of scope. Ask before adding.
 9. **Media in hidden containers does not pause.** Do not add code for it. Document it in `BLOCKS.md` under "Known issues".
 10. **Forbidden skills in this repo:** `theme-factory`, `brand-guidelines`, `canvas-design`, `frontend-design`.
@@ -52,21 +52,49 @@ You are an assembler, not an author. Your job is to locate official markup, copy
 
 ## Block format
 
-Every block uses this exact structure. The label sits outside the markers so the block can be copied cleanly.
+Every block on a gallery page uses this exact structure. The badge row is the `.card-header` itself (no nested wrapper), and it sits outside the markers so the block can be copied cleanly.
 
 ```html
-<div class="d-flex align-items-center gap-2 mb-2">
-  <span class="badge text-bg-secondary">CARD-07</span>
-  <small class="text-body-secondary">Pricing card</small>
-</div>
-<!-- block:start CARD-07 | name: Pricing card | src: ref/examples/pricing/index.html | ux: NN/g Cards -->
-...official markup...
-<!-- block:end CARD-07 -->
+<section id="card-07" class="mb-5 card">
+  <div class="d-flex align-items-center gap-2 card-header">
+    <span class="badge text-bg-secondary">CARD-07</span>
+    <small class="text-body-secondary">Pricing card</small>
+  </div>
+  <div class="card-body">
+    <!-- block:start CARD-07 | name: Pricing card | src: ref/examples/pricing/index.html | ux: NN/g Cards -->
+    ...official markup...
+    <!-- block:end CARD-07 -->
+  </div>
+</section>
 ```
 
 ID prefixes: `HOME`, `ART`, `LAYOUT`, `HDR`, `NAV`, `NAVX` (navs, dropdowns, sidebars, breadcrumbs, pagination), `FTR`, `CARD`, `CAR`, `MEDIA`, `MAP`, `COMP`, `FORM`, `THEME`. Number with two digits, in page order. IDs never change once published.
 
 Allowed UX references: the Bootstrap example itself, Nielsen Norman Group, GOV.UK Design System, Material Design 3, W3C WAI tutorials, WCAG 2.2.
+
+## Media blocks (`media.html` only)
+
+Bootstrap ships almost no media markup. This section is the only permission to compose it. Containers are copied from `ref/` like any other block; only the media element and the classes listed here are added.
+
+1. **Placement.** When the container has an `<img>`, the media element replaces it and keeps its `class` unchanged. When it has none, append the media element at the end of the content area. Delete nothing else. In `.ratio` snippets, the media element replaces the child, and only the ratio modifier class may change.
+2. **Allowed elements, closed attribute lists** (plus `class` as allowed in rules 1 and 3):
+   - Video: `<video src controls preload="metadata" playsinline></video>`
+   - Background video (hero only): `<video src autoplay muted loop playsinline></video>`
+   - Audio: `<audio src controls preload="metadata"></audio>`
+   - YouTube: `<iframe src title allowfullscreen></iframe>`, always inside `.ratio`
+   - SoundCloud: `<iframe src title width="100%" height="166" allow="autoplay"></iframe>`
+   - Local files come from `assets/video/` and `assets/audio/`. Embed `src` and `title` come from `assets/EMBEDS.md`.
+3. **Allowed added classes:**
+   - `w-100` on an `<audio>`, and on a `<video>` appended to a content area.
+   - Hero with background video: `position-relative overflow-hidden` on the wrapper; `position-absolute top-0 start-0 w-100 h-100 object-fit-cover` on the video; `position-relative` on the content wrapper.
+4. No JS, no custom CSS, no `<track>`, no `poster`.
+5. **Known issues** to log in `BLOCKS.md` on every block they apply to:
+   - Media in hidden containers keeps playing.
+   - Background video has no pause control (WCAG 2.2.2) and ignores reduced motion.
+   - Native video has no captions track.
+   - Carousel side controls cover the video edges, including part of the native controls.
+   - Playlist players do not stop each other.
+   - The mini player is not fixed; add `fixed-bottom` when reusing.
 
 ## Layout rules
 

@@ -87,9 +87,13 @@ Closed inventory. Anything not listed here is out of scope (see `CLAUDE.md`).
 - UX: W3C WAI carousel tutorial, NN/g (carousels).
 
 ### media.html — Mídia
-- [ ] Matrix: containers × media type. Media: local video (`assets/video/`), YouTube embed, local audio (`assets/audio/`), Spotify or SoundCloud embed (`assets/EMBEDS.md`).
-- [ ] Containers: ratio 16x9, 4x3, 1x1, 21x9; figure with caption; card (image cap, overlay, horizontal); modal; offcanvas; accordion; tabs; carousel slide; list group playlist; hero with background video (`object-fit-cover` + position utilities); mini player (`fixed-bottom` + card).
-- [ ] Known issue on hidden containers: media keeps playing.
+Media: local video (`assets/video/clip-01.mp4`, `hero-loop.mp4`), local audio (`assets/audio/track-01.mp3`, `track-02.mp3`), YouTube and SoundCloud embeds (`assets/EMBEDS.md`). Composition rules: `CLAUDE.md` "Media blocks". 18 blocks in this order, two stages (MEDIA-01..10, MEDIA-11..18).
+- [x] Ratio: MEDIA-01..04 YouTube at 16x9, 4x3, 1x1, 21x9; MEDIA-05 video at 16x9.
+- [x] Standalone audio: MEDIA-06 audio; MEDIA-07 SoundCloud.
+- [x] Content, with video: MEDIA-08 figure with caption; MEDIA-09 card with media on top; MEDIA-10 horizontal card.
+- [ ] Interactive: MEDIA-11 modal (YouTube); MEDIA-12 offcanvas (SoundCloud); MEDIA-13 accordion (audio); MEDIA-14 tabs (YouTube and video); MEDIA-15 carousel (video).
+- [ ] Compositions: MEDIA-16 playlist, list group with one audio per item; MEDIA-17 hero with background video; MEDIA-18 mini player card with audio, without `fixed-bottom`.
+- [ ] Known issues as listed in `CLAUDE.md` "Media blocks".
 - UX: WCAG 2.2 (1.4.2 Audio Control, captions), NN/g (video and audio UX).
 
 ### maps.html — Mapas
@@ -141,16 +145,16 @@ Images (JPG or WebP, ~1600 px wide, under 400 KB):
 - `assets/img/edge-dark-01..02` (very dark)
 - `assets/img/edge-busy-01..02` (busy texture: foliage, crowds)
 
-Video (MP4 H.264, 720p or 1080p, 10–20 s, under 10 MB):
+Video (MP4 H.264, 16:9, 540p to 1080p, under 10 MB):
 - `assets/video/clip-01.mp4` (general)
 - `assets/video/hero-loop.mp4` (calm, loopable, for background)
 
-Audio (MP3, 30–90 s):
+Audio (MP3, under 5 MB):
 - `assets/audio/track-01.mp3`, `assets/audio/track-02.mp3`
 
 `assets/EMBEDS.md` (Pedro fills in):
 - YouTube video URL
-- Spotify or SoundCloud embed code
+- SoundCloud embed URL
 - Google Maps embed code (Share → Embed a map, Av. Paulista)
 - OpenStreetMap embed code (Share → HTML, Av. Paulista)
 

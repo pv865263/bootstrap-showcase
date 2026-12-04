@@ -1,0 +1,202 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="Bootstrap 5.3.8 showcase — Mídia">
+    <title>Mídia — Bootstrap Showcase</title>
+    <link id="css-default" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <link id="css-custom" href="theme/bootstrap.min.css" rel="stylesheet" disabled>
+  </head>
+  <body>
+    <div id="slot-top"></div>
+
+    <main class="container py-5">
+      <h1>Mídia</h1>
+      <p class="lead">Vídeo, áudio e embeds do YouTube e SoundCloud compostos com helpers e componentes do Bootstrap 5.3.8.</p>
+
+      <nav aria-label="Índice de blocos">
+        <ul class="list-unstyled">
+          <li><a href="#media-01">MEDIA-01 — Ratio 16x9, YouTube</a></li>
+          <li><a href="#media-02">MEDIA-02 — Ratio 4x3, YouTube</a></li>
+          <li><a href="#media-03">MEDIA-03 — Ratio 1x1, YouTube</a></li>
+          <li><a href="#media-04">MEDIA-04 — Ratio 21x9, YouTube</a></li>
+          <li><a href="#media-05">MEDIA-05 — Ratio 16x9, local video</a></li>
+          <li><a href="#media-06">MEDIA-06 — Standalone audio</a></li>
+          <li><a href="#media-07">MEDIA-07 — Standalone SoundCloud</a></li>
+          <li><a href="#media-08">MEDIA-08 — Figure with caption, video</a></li>
+          <li><a href="#media-09">MEDIA-09 — Image cap, video</a></li>
+          <li><a href="#media-10">MEDIA-10 — Horizontal card, video</a></li>
+        </ul>
+      </nav>
+
+      <section id="media-01" class="mb-5 card">
+        <div class="d-flex align-items-center gap-2 card-header">
+          <span class="badge text-bg-secondary">MEDIA-01</span>
+          <small class="text-body-secondary">Ratio 16x9, YouTube</small>
+        </div>
+        <div class="card-body">
+          <!-- block:start MEDIA-01 | name: Ratio 16x9, YouTube | src: ref/src/site/src/content/docs/helpers/ratio.mdx:21-23 | ux: WCAG 2.2; NN/g (video and audio UX) -->
+          <div class="ratio ratio-16x9">
+            <iframe src="https://www.youtube.com/embed/dQw4w9WgXcQ" title="Rick Astley, Never Gonna Give You Up (official video)" allowfullscreen></iframe>
+          </div>
+          <!-- block:end MEDIA-01 -->
+        </div>
+      </section>
+
+      <section id="media-02" class="mb-5 card">
+        <div class="d-flex align-items-center gap-2 card-header">
+          <span class="badge text-bg-secondary">MEDIA-02</span>
+          <small class="text-body-secondary">Ratio 4x3, YouTube</small>
+        </div>
+        <div class="card-body">
+          <div class="row">
+            <div class="col-md-6">
+              <!-- block:start MEDIA-02 | name: Ratio 4x3, YouTube | src: ref/src/site/src/content/docs/helpers/ratio.mdx:32-34 | ux: WCAG 2.2; NN/g (video and audio UX) -->
+              <div class="ratio ratio-4x3">
+                <iframe src="https://www.youtube.com/embed/dQw4w9WgXcQ" title="Rick Astley, Never Gonna Give You Up (official video)" allowfullscreen></iframe>
+              </div>
+              <!-- block:end MEDIA-02 -->
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="media-03" class="mb-5 card">
+        <div class="d-flex align-items-center gap-2 card-header">
+          <span class="badge text-bg-secondary">MEDIA-03</span>
+          <small class="text-body-secondary">Ratio 1x1, YouTube</small>
+        </div>
+        <div class="card-body">
+          <div class="row">
+            <div class="col-md-6">
+              <!-- block:start MEDIA-03 | name: Ratio 1x1, YouTube | src: ref/src/site/src/content/docs/helpers/ratio.mdx:29-31 | ux: WCAG 2.2; NN/g (video and audio UX) -->
+              <div class="ratio ratio-1x1">
+                <iframe src="https://www.youtube.com/embed/dQw4w9WgXcQ" title="Rick Astley, Never Gonna Give You Up (official video)" allowfullscreen></iframe>
+              </div>
+              <!-- block:end MEDIA-03 -->
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="media-04" class="mb-5 card">
+        <div class="d-flex align-items-center gap-2 card-header">
+          <span class="badge text-bg-secondary">MEDIA-04</span>
+          <small class="text-body-secondary">Ratio 21x9, YouTube</small>
+        </div>
+        <div class="card-body">
+          <!-- block:start MEDIA-04 | name: Ratio 21x9, YouTube | src: ref/src/site/src/content/docs/helpers/ratio.mdx:38-40 | ux: WCAG 2.2; NN/g (video and audio UX) -->
+          <div class="ratio ratio-21x9">
+            <iframe src="https://www.youtube.com/embed/dQw4w9WgXcQ" title="Rick Astley, Never Gonna Give You Up (official video)" allowfullscreen></iframe>
+          </div>
+          <!-- block:end MEDIA-04 -->
+        </div>
+      </section>
+
+      <section id="media-05" class="mb-5 card">
+        <div class="d-flex align-items-center gap-2 card-header">
+          <span class="badge text-bg-secondary">MEDIA-05</span>
+          <small class="text-body-secondary">Ratio 16x9, local video</small>
+        </div>
+        <div class="card-body">
+          <!-- block:start MEDIA-05 | name: Ratio 16x9, local video | src: ref/src/site/src/content/docs/helpers/ratio.mdx:21-23 | ux: WCAG 2.2; NN/g (video and audio UX) -->
+          <div class="ratio ratio-16x9">
+            <video src="assets/video/clip-01.mp4" controls preload="metadata" playsinline></video>
+          </div>
+          <!-- block:end MEDIA-05 -->
+        </div>
+      </section>
+
+      <section id="media-06" class="mb-5 card">
+        <div class="d-flex align-items-center gap-2 card-header">
+          <span class="badge text-bg-secondary">MEDIA-06</span>
+          <small class="text-body-secondary">Standalone audio</small>
+        </div>
+        <div class="card-body">
+          <!-- block:start MEDIA-06 | name: Standalone audio | src: none (CLAUDE.md Media blocks) | ux: WCAG 2.2; NN/g (video and audio UX) -->
+          <audio src="assets/audio/track-01.mp3" controls preload="metadata" class="w-100"></audio>
+          <!-- block:end MEDIA-06 -->
+        </div>
+      </section>
+
+      <section id="media-07" class="mb-5 card">
+        <div class="d-flex align-items-center gap-2 card-header">
+          <span class="badge text-bg-secondary">MEDIA-07</span>
+          <small class="text-body-secondary">Standalone SoundCloud</small>
+        </div>
+        <div class="card-body">
+          <!-- block:start MEDIA-07 | name: Standalone SoundCloud | src: none (CLAUDE.md Media blocks) | ux: WCAG 2.2; NN/g (video and audio UX) -->
+          <iframe src="https://w.soundcloud.com/player/?url=https%3A//soundcloud.com/rick-astley-official/never-gonna-give-you-up" title="Rick Astley, Never Gonna Give You Up (SoundCloud)" width="100%" height="166" allow="autoplay"></iframe>
+          <!-- block:end MEDIA-07 -->
+        </div>
+      </section>
+
+      <section id="media-08" class="mb-5 card">
+        <div class="d-flex align-items-center gap-2 card-header">
+          <span class="badge text-bg-secondary">MEDIA-08</span>
+          <small class="text-body-secondary">Figure with caption, video</small>
+        </div>
+        <div class="card-body">
+          <div class="row">
+            <div class="col-lg-8">
+              <!-- block:start MEDIA-08 | name: Figure with caption, video | src: ref/src/site/src/content/docs/content/figures.mdx:11-14 | ux: WCAG 2.2; NN/g (video and audio UX) -->
+              <figure class="figure">
+                <video src="assets/video/clip-01.mp4" class="figure-img img-fluid rounded" controls preload="metadata" playsinline></video>
+                <figcaption class="figure-caption">Lorem ipsum dolor sit amet consectetur.</figcaption>
+              </figure>
+              <!-- block:end MEDIA-08 -->
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="media-09" class="mb-5 card">
+        <div class="d-flex align-items-center gap-2 card-header">
+          <span class="badge text-bg-secondary">MEDIA-09</span>
+          <small class="text-body-secondary">Image cap, video</small>
+        </div>
+        <div class="card-body">
+          <!-- block:start MEDIA-09 | name: Image cap, video | src: ref/src/site/src/content/docs/components/card.mdx:62-67 | ux: NN/g Cards; WCAG 2.2 -->
+          <div class="card" style="width: 18rem;">
+            <video src="assets/video/clip-01.mp4" class="card-img-top" controls preload="metadata" playsinline></video>
+            <div class="card-body">
+              <p class="card-text">Lorem ipsum dolor sit amet consectetur adipiscing elit sed do eiusmod tempor incididunt ut labore et dolore magna aliqua</p>
+            </div>
+          </div>
+          <!-- block:end MEDIA-09 -->
+        </div>
+      </section>
+
+      <section id="media-10" class="mb-5 card">
+        <div class="d-flex align-items-center gap-2 card-header">
+          <span class="badge text-bg-secondary">MEDIA-10</span>
+          <small class="text-body-secondary">Horizontal card, video</small>
+        </div>
+        <div class="card-body">
+          <!-- block:start MEDIA-10 | name: Horizontal card, video | src: ref/src/site/src/content/docs/components/card.mdx:361-374 | ux: NN/g Cards; WCAG 2.2 -->
+          <div class="card mb-3" style="max-width: 540px;">
+            <div class="row g-0">
+              <div class="col-md-4">
+                <video src="assets/video/clip-01.mp4" class="img-fluid rounded-start" controls preload="metadata" playsinline></video>
+              </div>
+              <div class="col-md-8">
+                <div class="card-body">
+                  <h5 class="card-title">Lorem ipsum</h5>
+                  <p class="card-text">Lorem ipsum dolor sit amet consectetur adipiscing elit sed do eiusmod tempor incididunt ut labore et dolore magna aliqua ut enim ad minim</p>
+                  <p class="card-text"><small class="text-body-secondary">Lorem ipsum dolor sit amet</small></p>
+                </div>
+              </div>
+            </div>
+          </div>
+          <!-- block:end MEDIA-10 -->
+        </div>
+      </section>
+    </main>
+
+    <div id="slot-footer"></div>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+    <script src="js/site.js"></script>
+  </body>
+</html>

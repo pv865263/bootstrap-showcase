@@ -12,3 +12,7 @@
 | landscape-03.jpg | Pexels User | https://www.pexels.com/pt-br/foto/pessoas-oceano-mar-natacao-7987177/ | Pexels License |
 | edge-light-01.jpg | Dimitry Anikin | https://www.pexels.com/pt-br/foto/gaivotas-sobrevoando-a-costa-de-dublin-40473042/ | Pexels License |
 | edge-light-02.jpg | Jala Pishyari | https://www.pexels.com/pt-br/foto/frio-com-frio-neve-natureza-11823183/ | Pexels License |
+| clip-01.mp4 | Picasso Dela Cruz | https://www.pexels.com/pt-br/video/praia-rochosa-panoramica-em-el-nido-palawan-41259809/ | Pexels License |
+| hero-loop.mp4 | Constantino Filmes | https://www.pexels.com/pt-br/video/por-do-sol-cenico-na-praia-de-fernando-de-noronha-35012122/ | Pexels License |
+| track-01.mp3 | AtlasAudio | https://pixabay.com/pt/music/piano-solo-instrumental-519455/ | Pixabay Content License |
+| track-02.mp3 | andriig | https://pixabay.com/pt/music/grupo-ac%C3%BAstico-relaxing-relaxing-music-643268/ | Pixabay Content License |
